@@ -1,0 +1,496 @@
+{
+  "passed": true,
+  "synthetic_pretraining": {
+    "backgrounds": 800,
+    "fitting_backgrounds": 720,
+    "synthetic_validation_backgrounds": 80,
+    "fitting_backgrounds_with_accepted_crops": 716,
+    "validation_backgrounds_with_accepted_crops": 80,
+    "accepted_positive_crops": 1507,
+    "normal_crops": 190,
+    "rejected_crops": 93,
+    "best_epoch": 35,
+    "fitting": {
+      "precise_synthetic_pixel_f1": 0.8375562346074141,
+      "objective": 0.1976328406861571,
+      "tp": 1162567,
+      "fp": 239363,
+      "fn": 211596
+    },
+    "validation": {
+      "precise_synthetic_pixel_f1": 0.8246001444639356,
+      "objective": 0.21592246030652246,
+      "tp": 159824,
+      "fp": 37785,
+      "fn": 30207
+    },
+    "random_encoder_synthetic_validation": {
+      "precise_synthetic_pixel_f1": 0.05819675532516803,
+      "objective": 1.1867206734280253,
+      "tp": 190031,
+      "fp": 6150577,
+      "fn": 0
+    },
+    "changed_encoder_tensors": 6,
+    "background_provenance_and_group_isolation_verified": true,
+    "all_transfer_heads_initially_preserve_teacher": true,
+    "synthetic_checkpoint_predictions_restored": true
+  },
+  "experiments": [
+    {
+      "name": "scratch_finetune",
+      "variant": "scratch_finetune",
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192601,
+        "fp": 20095,
+        "fn": 22910,
+        "tn": 91514794,
+        "precision": 0.9055224357768834,
+        "recall": 0.8936945213933396,
+        "f1": 0.8995696006837814,
+        "iou": 0.8174706925969627,
+        "accuracy": 0.9995312826974051
+      },
+      "fitting": {
+        "tp": 790237,
+        "fp": 57404,
+        "fn": 71807,
+        "tn": 366082152,
+        "precision": 0.9322779337007059,
+        "recall": 0.9167014676745039,
+        "f1": 0.924424089817715,
+        "iou": 0.8594689422349061,
+        "accuracy": 0.9996479279654367
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": 0.0002891427551564574,
+      "paired_baseline_difference_95": [
+        -0.00024687086944941703,
+        0.0009666273869252839
+      ],
+      "selected_epochs": [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.0024411109276966103,
+        -0.0017419934923249558,
+        -0.003253822741625001,
+        -0.04732473134916726,
+        -0.010924391996269822
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "pretrained_finetune",
+      "variant": "pretrained_finetune",
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192531,
+        "fp": 20147,
+        "fn": 22980,
+        "tn": 91514742,
+        "precision": 0.9052699385926142,
+        "recall": 0.8933697119868591,
+        "f1": 0.899280457928625,
+        "iou": 0.8169932699080872,
+        "accuracy": 0.9995299530029297
+      },
+      "fitting": {
+        "tp": 790461,
+        "fp": 57386,
+        "fn": 71583,
+        "tn": 366082170,
+        "precision": 0.9323156182660315,
+        "recall": 0.9169613151996882,
+        "f1": 0.9245747243537746,
+        "iou": 0.8597293975615327,
+        "accuracy": 0.9996485873631069
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": 0.0,
+      "paired_baseline_difference_95": [
+        0.0,
+        0.0
+      ],
+      "selected_epochs": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.008090931400113521,
+        -0.0009955011221512988,
+        -0.0018662479691294864,
+        -0.05143410512754665,
+        -0.01001203081494173
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "scratch_frozen",
+      "variant": "scratch_frozen",
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192601,
+        "fp": 20095,
+        "fn": 22910,
+        "tn": 91514794,
+        "precision": 0.9055224357768834,
+        "recall": 0.8936945213933396,
+        "f1": 0.8995696006837814,
+        "iou": 0.8174706925969627,
+        "accuracy": 0.9995312826974051
+      },
+      "fitting": {
+        "tp": 790236,
+        "fp": 57404,
+        "fn": 71808,
+        "tn": 366082152,
+        "precision": 0.9322778538058609,
+        "recall": 0.9167003076409093,
+        "f1": 0.9244234607096984,
+        "iou": 0.859467854625819,
+        "accuracy": 0.9996479252406529
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": 0.0002891427551564574,
+      "paired_baseline_difference_95": [
+        -0.00024687086944941703,
+        0.0009666273869252839
+      ],
+      "selected_epochs": [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.0016311419883705547,
+        -0.001694402737752121,
+        -0.003210007311504337,
+        -0.04709205788960247,
+        -0.011041473580417849
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "pretrained_frozen",
+      "variant": "pretrained_frozen",
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192625,
+        "fp": 20327,
+        "fn": 22886,
+        "tn": 91514562,
+        "precision": 0.9045465644840152,
+        "recall": 0.8938058846184186,
+        "f1": 0.8991441501366513,
+        "iou": 0.8167682900974398,
+        "accuracy": 0.9995290156773159
+      },
+      "fitting": {
+        "tp": 790895,
+        "fp": 57882,
+        "fn": 71149,
+        "tn": 366081674,
+        "precision": 0.9318054094302743,
+        "recall": 0.9174647697797328,
+        "f1": 0.9245794855218635,
+        "iou": 0.8597376310703252,
+        "accuracy": 0.9996484184265136
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": -0.000136307791973711,
+      "paired_baseline_difference_95": [
+        -0.00033950473099692566,
+        5.6064398888971886e-05
+      ],
+      "selected_epochs": [
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.004052898986704578,
+        -0.0005785421135244828,
+        -0.0023938496514726015,
+        -0.04906039409349017,
+        -0.01053077850326678
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "scratch_finetune_repeat",
+      "variant": "scratch_finetune",
+      "seed": 20261016,
+      "held_out": {
+        "tp": 192039,
+        "fp": 17749,
+        "fn": 23472,
+        "tn": 91517140,
+        "precision": 0.9153955421663775,
+        "recall": 0.8910867658727397,
+        "f1": 0.9030775995240995,
+        "iou": 0.8232830318099974,
+        "accuracy": 0.9995507267543248
+      },
+      "fitting": {
+        "tp": 789369,
+        "fp": 60055,
+        "fn": 72675,
+        "tn": 366079501,
+        "precision": 0.9292991485995216,
+        "recall": 0.9156945585144146,
+        "f1": 0.922446694884158,
+        "iou": 0.8560566707045556,
+        "accuracy": 0.9996383394513811
+      },
+      "baseline_f1": 0.9050669034180988,
+      "difference": -0.001989303893999317,
+      "paired_baseline_difference_95": [
+        -0.005542052305420042,
+        0.001141502390793739
+      ],
+      "selected_epochs": [
+        0,
+        70,
+        10,
+        30,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.004755951511299594,
+        0.007098225817880888,
+        -0.0013220069626670439,
+        -0.0007193733817665304,
+        -0.00939620481017689
+      ],
+      "maximum_fold_fit_minus_held": 0.04597793534373518
+    },
+    {
+      "name": "pretrained_finetune_repeat",
+      "variant": "pretrained_finetune",
+      "seed": 20261016,
+      "held_out": {
+        "tp": 191962,
+        "fp": 17585,
+        "fn": 23549,
+        "tn": 91517304,
+        "precision": 0.916080879229958,
+        "recall": 0.8907294755256112,
+        "f1": 0.9032273242710407,
+        "iou": 0.8235319353399457,
+        "accuracy": 0.9995516749790737
+      },
+      "fitting": {
+        "tp": 788980,
+        "fp": 59122,
+        "fn": 73064,
+        "tn": 366080434,
+        "precision": 0.9302890454214233,
+        "recall": 0.9152433054461258,
+        "f1": 0.9227048450834022,
+        "iou": 0.8565014340520601,
+        "accuracy": 0.9996398217337472
+      },
+      "baseline_f1": 0.9050669034180988,
+      "difference": -0.0018395791470581235,
+      "paired_baseline_difference_95": [
+        -0.0057512224744933034,
+        0.0016800949300812508
+      ],
+      "selected_epochs": [
+        0,
+        60,
+        20,
+        20,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.005528313943171215,
+        0.007675147077106481,
+        -0.0022441546976330606,
+        -0.000167409504168603,
+        -0.007231047340701013
+      ],
+      "maximum_fold_fit_minus_held": 0.046513164652364214
+    },
+    {
+      "name": "scratch_frozen_repeat",
+      "variant": "scratch_frozen",
+      "seed": 20261016,
+      "held_out": {
+        "tp": 192074,
+        "fp": 17795,
+        "fn": 23437,
+        "tn": 91517094,
+        "precision": 0.9152090113356427,
+        "recall": 0.8912491705759799,
+        "f1": 0.9030701960599934,
+        "iou": 0.8232707259993314,
+        "accuracy": 0.9995506068638392
+      },
+      "fitting": {
+        "tp": 789457,
+        "fp": 60167,
+        "fn": 72587,
+        "tn": 366079389,
+        "precision": 0.929183968437803,
+        "recall": 0.915796641470737,
+        "f1": 0.9224417351963115,
+        "iou": 0.8560481278145674,
+        "accuracy": 0.9996382740565709
+      },
+      "baseline_f1": 0.9050669034180988,
+      "difference": -0.0019967073581054207,
+      "paired_baseline_difference_95": [
+        -0.005515517986681079,
+        0.001126107693049158
+      ],
+      "selected_epochs": [
+        0,
+        70,
+        10,
+        40,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.0034388466535348883,
+        0.007108635209231773,
+        -0.0008147137786527203,
+        -0.001055138948284462,
+        -0.00940608161840939
+      ],
+      "maximum_fold_fit_minus_held": 0.045803200191764204
+    },
+    {
+      "name": "pretrained_frozen_repeat",
+      "variant": "pretrained_frozen",
+      "seed": 20261016,
+      "held_out": {
+        "tp": 191246,
+        "fp": 17419,
+        "fn": 24265,
+        "tn": 91517470,
+        "precision": 0.9165216974576474,
+        "recall": 0.8874071393107544,
+        "f1": 0.9017294707857116,
+        "iou": 0.821044949126347,
+        "accuracy": 0.9995456804547991
+      },
+      "fitting": {
+        "tp": 787656,
+        "fp": 58172,
+        "fn": 74388,
+        "tn": 366081384,
+        "precision": 0.9312247880183678,
+        "recall": 0.9137074209669112,
+        "f1": 0.9223829420471792,
+        "iou": 0.8559468646491694,
+        "accuracy": 0.9996388026646206
+      },
+      "baseline_f1": 0.9050669034180988,
+      "difference": -0.0033374326323871717,
+      "paired_baseline_difference_95": [
+        -0.008090338735017601,
+        0.0006830604121519804
+      ],
+      "selected_epochs": [
+        0,
+        40,
+        10,
+        20,
+        0
+      ],
+      "inner_last_minus_initial_f1": [
+        -0.0022057897273538574,
+        0.005836574420813978,
+        -0.0002166257515533454,
+        -5.910604683367904e-05,
+        -0.00803537190725978
+      ],
+      "maximum_fold_fit_minus_held": 0.05105377721782467
+    }
+  ],
+  "matched_controls": [
+    {
+      "mode": "finetune",
+      "seed": 20261006,
+      "scratch_f1": 0.8995696006837814,
+      "pretrained_f1": 0.899280457928625,
+      "difference": -0.0002891427551564574,
+      "paired_difference_95": [
+        -0.000966627386925284,
+        0.000246870869449417
+      ],
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    },
+    {
+      "mode": "finetune",
+      "seed": 20261016,
+      "scratch_f1": 0.9030775995240995,
+      "pretrained_f1": 0.9032273242710407,
+      "difference": 0.0001497247469411933,
+      "paired_difference_95": [
+        -0.0004647335786234469,
+        0.0009761118683713564
+      ],
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    },
+    {
+      "mode": "frozen",
+      "seed": 20261006,
+      "scratch_f1": 0.8995696006837814,
+      "pretrained_f1": 0.8991441501366513,
+      "difference": -0.0004254505471301684,
+      "paired_difference_95": [
+        -0.0011265880069096096,
+        0.00014903754761721116
+      ],
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    },
+    {
+      "mode": "frozen",
+      "seed": 20261016,
+      "scratch_f1": 0.9030701960599934,
+      "pretrained_f1": 0.9017294707857116,
+      "difference": -0.001340725274281751,
+      "paired_difference_95": [
+        -0.002816244285359071,
+        -5.801173043806521e-05
+      ],
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    }
+  ],
+  "restored_predictions_verified": 2800,
+  "prediction_inputs_stripped_of_labels_verified": true,
+  "image_grouped_inner_outer_folds_verified": true,
+  "cross_fitted_teacher_isolation_verified": true,
+  "adopt_candidate": false,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 4,
+  "source_sha256": {
+    "synthetic_v8.py": "02bb73255f782f91e52c0366e83b8f9d7327bbf191402e69bf377e6bbe98499d",
+    "transfer_v8.py": "3cc1bb966aeffce0a7549dbc4fdcce208e09b4a59ff3e1047d22d9eb7c738313",
+    "scripts/check_round8.py": "7d444cf9bc46c18dd6a35f446e6ae5a4d8e873b514d7737661aca2477ec71886",
+    "scripts/run_round8.py": "8cef3651318d455b5e6124465f098518209049726bf3bcee3520efd175e84ae9"
+  },
+  "checkpoint_sha256": {
+    "pretrained_encoder.pt": "d9ccad6a4d03f2505d47821e5d38d5285a49c2147aaa5e9196f58573bb833cda"
+  },
+  "limitations": "Synthetic support is a different target from real weak ellipses. All 800 backgrounds were used for existing AE training; synthetic holdout only isolates the new encoder fitting. Real validation images are reused across method development. Paired image bootstrap excludes fold dependence and adaptive selection uncertainty. No proof of absence of overfitting."
+}

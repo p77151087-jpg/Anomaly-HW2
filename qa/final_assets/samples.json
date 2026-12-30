@@ -1,0 +1,26 @@
+[
+  {
+    "validation_index": 0,
+    "original_image": "data/Class8/Train/1794.PNG",
+    "defective": false,
+    "image": "sample_0.png",
+    "mask": null,
+    "split": "official Train reserved validation example,not Test"
+  },
+  {
+    "validation_index": 200,
+    "original_image": "data/Class8/Train/1152.PNG",
+    "defective": true,
+    "image": "sample_200.png",
+    "mask": "sample_200_mask.png",
+    "split": "official Train reserved validation example,not Test"
+  },
+  {
+    "validation_index": 201,
+    "original_image": "data/Class8/Train/1154.PNG",
+    "defective": true,
+    "image": "sample_201.png",
+    "mask": "sample_201_mask.png",
+    "split": "official Train reserved validation example,not Test"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "test_loaded": false,
+  "checks": [
+    "Both outer split seeds are disjoint and cover 350 validation images once",
+    "Exported predictions equal sklearn predictions on every validation image",
+    "Prediction invariant to removed/mutated label geometry and image paths",
+    "Direct residual-to-prediction equals prepared-feature predictions on validation probes"
+  ]
+}

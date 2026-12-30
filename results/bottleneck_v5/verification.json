@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "native_validation_masks_verified": 350,
+  "tiny_width_masks": [
+    {
+      "index": 222,
+      "path": "data/Class8/Train/Label/1322_label.PNG",
+      "area": 99,
+      "axes": [
+        1.3997490306405729,
+        22.67515687585614
+      ]
+    },
+    {
+      "index": 252,
+      "path": "data/Class8/Train/Label/1502_label.PNG",
+      "area": 26,
+      "axes": [
+        0.20417288722217378,
+        43.9284891566506
+      ]
+    },
+    {
+      "index": 289,
+      "path": "data/Class8/Train/Label/1827_label.PNG",
+      "area": 250,
+      "axes": [
+        1.6668522840571032,
+        47.93776568180389
+      ]
+    },
+    {
+      "index": 304,
+      "path": "data/Class8/Train/Label/1951_label.PNG",
+      "area": 2,
+      "axes": [
+        0.0,
+        13.92838827718412
+      ]
+    }
+  ],
+  "prediction_label_independence_verified": true,
+  "same_outer_splits_verified": true,
+  "comparisons": [
+    {
+      "seed": 20261006,
+      "round4_f1": 0.898244171953922,
+      "candidate_f1": 0.8985993039643264,
+      "difference": 0.0003551320104043798,
+      "paired_bootstrap_95": [
+        -0.005846869689806342,
+        0.006375423611495661
+      ]
+    },
+    {
+      "seed": 20261016,
+      "round4_f1": 0.9018051964506093,
+      "candidate_f1": 0.9007894859053546,
+      "difference": -0.0010157105452547333,
+      "paired_bootstrap_95": [
+        -0.011555828307554711,
+        0.008546639345568135
+      ]
+    }
+  ],
+  "official_test_loaded": false,
+  "bootstrap_limitation": "Paired image bootstrap of cross-fitted predictions; does not include dependence between folds or adaptive selection uncertainty.",
+  "adopt_candidate": false,
+  "decision": "Retain round 4; no fifth official Test evaluation",
+  "source_sha256": {
+    "bottleneck_hw2.py": "b43fea7517a61f71f3c4245591b374c89a00855e7bb9c066780903793cf4e53d",
+    "signedcurve_hw2.py": "263277a5d837718a2708044fdc61a72769b7475c996391ddc6ec7b25fec22e82",
+    "scripts/probe_weighting_v5.py": "482f738c93b68223776b6e9a104510ce2fc3125aac6cad2346b7f921f274cbe7",
+    "scripts/summarize_bottleneck_v5.py": "b1c5a7cd977957eb19d1b07efd208edbbc3bf5ee36b7bf2d3002e533f8b84b03"
+  }
+}

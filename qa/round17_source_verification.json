@@ -1,0 +1,39 @@
+{
+  "tier": "Tier 2 task-directed direct-source fallback",
+  "project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+  "graph_available": false,
+  "graph_attempts": [
+    "index_status",
+    "search_graph targeted unet training/load",
+    "check_index_coverage all candidate paths and new files"
+  ],
+  "failure": "Transport closed",
+  "generation_claim": null,
+  "coverage_claim": "Unavailable; no completeness claim",
+  "source_sha256": {
+    "draem_v17.py": "27234624d7a210239da16e5920ce2df763b145441c28a12fb3e236bf23b50313",
+    "scripts/check_round17.py": "479effd9005417d29610676d5e81c8b14b5ef2bf411101ad57569c11dceb7d65",
+    "scripts/run_round17.py": "8985d391952e42d13748d3d0976fc1f5b0c675ef734efeef3c9ec39d8876fda5",
+    "scripts/prepare_draem17.py": "a6d71b51ca90673c9efc76ade886af1613a4e6e7fb354fd53e02e3da76600d53",
+    "scripts/diagnose_round17.py": "2a66268f0c708e6ec685e284b2ff171c0e7d576bb6b85cec91b17ad5f07a1f97",
+    "scripts/build_report.py": "02eb774780704aa0b104299fb98ac8dabee91801c025524fa5d7fd8f39d81ec7",
+    "scripts/build_report_round17.py": "99e2cd0f5ea9216969498bb511c9389d77ae2e4ce3dcfd54522e44dfa8c37b62",
+    "scripts/build_package.py": "a1fadae6058cdf2b7a7fc62021cc98a5e2a94c982ec6c7699f79c840982640ac",
+    "qa/verify_submission.py": "f4a3b67137cb64d04257614feba9ed22a02eece7ac448a51c1184eeabb1ea06f",
+    "qa/render_pdf.py": "4dca0d31afd7945d05ca4bb80ea67fa5606c4117fc3008e4883a8d3abc3eedce",
+    "qa/check_report_v17.py": "fa902e2b1117dac8a93469a0a67f37ba487c2298878d47851d1f803c30eecc09",
+    "qa/preflight_draem17.py": "65f4bf8df9d5b5f55a072b055fa13284ad3d4b34d053c76d97c8ca940e68b611",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219",
+    "reference/draem_official/model_unet.py": "fc8995f7f26599ea323dca5dfdae83ede3e19bf802cd0b748ecd46bea2beec1c",
+    "reference/draem_official/loss.py": "556a7718294b79d504e36673da537abfe5c3bacd49a0fe27ff1d87d3645981f9",
+    "reference/draem_official/data_loader.py": "92e6309293c8e36277471393d29f3cf13d007ccfb1fbacb3a5acfc4406c14ecd",
+    "reference/draem_official/perlin.py": "b6ab97c1fd81d0da2513f99bda6fdc65d96536d7abe4dab49f55bf73a7d64fc1",
+    "reference/draem_official/train_DRAEM.py": "b97daef7c7c5d8c6230635097f112e22dec4aa45effd4b1ed0b26fc72fe67113",
+    "reference/draem_official/test_DRAEM.py": "4dce02d522b4d632837dfb1e79ce782d0d651ff4faff269ad13a7e98602e4b64",
+    "scripts/audit_round17.py": "3bfeafef28222b9c0ec46161e49c17963990b86ca39e0079fc8eabb0ca3ee598",
+    "scripts/make_round17_report_plots.py": "baa890ea4d0967667383f966c5fec847d26a0f51ea961e636bf2a8a150baa80d",
+    "scripts/recalibrate_round17.py": "9fbdd9c6bce07fcfa30c5044c463d478b9059314bcaec9a317b30625eb7bef3f"
+  },
+  "evidence": "Exact task-directed source reads, authored sources, AST checks, official-source immutable manifest, numerical preflight, joint-training and inference runtime audits",
+  "coverage_attempt_after_compaction": "index_status and check_index_coverage: Transport closed"
+}

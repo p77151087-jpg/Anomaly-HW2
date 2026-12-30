@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "report_pages": 8,
+  "report_sha256": "78f419be0bb3c034092eb840138a2e28b38dcc52742da06258543e6604f2c02e",
+  "all_eight_rendered_pages_visually_reviewed": true,
+  "rendered_page_sha256": {
+    "page-1.png": "3afb2525f91f17f7f4a2148be739c10a6a7eb13ef41087c5584655bd16cb6085",
+    "page-2.png": "c467d6fe1484e01a5f6f1301c1717dc06e303f4d353d3935a219ffbdf97ac115",
+    "page-3.png": "1f008d133aac52989a8c2a31007e4538656c23deb614c49013bf68bcf5fb6c8b",
+    "page-4.png": "adcc6cf179b0d90cf8922b51447212bf64288d9dce7fb589e8952fc3012e9c2f",
+    "page-5.png": "e0ef63dacc27e671aa72654e0cba764511ed10de56722adfc488cbdc7c5defa4",
+    "page-6.png": "ee02866f1a052ea45878ffd8a19bdc5038c59a6361d345194b42691a7c7c327e",
+    "page-7.png": "2de99884148e2ad052d1c639961b93aaca32b7e07492ee1b8818ee689d2a34c3",
+    "page-8.png": "bb0df7dd428accea8bde13b12619ac6b9c5d94f38daa5163ee54958f5bc085b6"
+  },
+  "report_rubric_fields_verified": true
+}

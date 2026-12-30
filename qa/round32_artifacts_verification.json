@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "state": "Completed",
+  "adopt_candidate": false,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 5,
+  "neural_training": true,
+  "new_neural_models": 4,
+  "retained_controls": 2,
+  "experiment_verification_sha256": "08f737bb790e9cd4fe6051460c2c2d2a1a04dd80c671e333ce9e1aeb9f0980b3",
+  "input_protocol_sha256": "b028c7bd8bd72b80fd55c0238284da230e017077b4845788b9009620e698568f",
+  "source_sha256": {
+    "scripts/build_round32_supplement.py": "b7d1807648558793d1fd4bb9da6edeb6d8c28aebaa3011e0f6134e51f70298ac",
+    "scripts/make_round32_plots.py": "4d4e3262589760cf073a8c087d4fdaa5ddd292de8430cdbe3bbd8bafc4ad7aed",
+    "qa/archive_before_round32.py": "e048963b900441e594b380eee1b55269ef5b9c7c24874d9a3592ab85b959e4e0",
+    "qa/check_round32_notebook.py": "67ba9ecb0e747260c7f14a415f00587a93bc5aa6d16cd5a2aa6a9190ec89ec26",
+    "qa/render_round32_pdf.py": "b1e13202deb31d332f335e83b53f2b83cf496d471ec1e1bad76e9a7842fa8922",
+    "qa/build_round32_package.py": "ae84ee09e60f92504f7848baf8aa256bbd4b4e431805ffce9a612f22bb5bfbf1",
+    "qa/check_round32_artifacts.py": "8bdf5850e3589be218d6280c4219ff6a7d368669ef035961b2423289cefb4f66"
+  },
+  "graph_evidence_sha256": "aaa02a06464c3bcb893969de99fc4642659876acba9c72257b006f09fd5481b9",
+  "all_prior_zip_members_preserved": true,
+  "prior_reports_and_notebooks_unchanged": true,
+  "zip_member_count": 1496,
+  "checkpoint_sha256": {
+    "results/optimization_v32/gradient_weak_seed42/last.pt": "3e68fb2a8df5741715f6c7c7c3e5d4bda1c42998523db7eb98e4f4344a26c975",
+    "results/optimization_v32/gradient_strong_seed42/last.pt": "4d0afc83bb63ee487f20aadb984a90d0bb916efc11c1ee24791b39b0f17a56d1",
+    "results/optimization_v32/gradient_weak_seed123/last.pt": "9d4a91209d6369fcc5e2b4887ec21d9435d127a7f192ee40d813fd368dc0ab61",
+    "results/optimization_v32/gradient_strong_seed123/last.pt": "a811b7ec3d2a3cb1039ddd1d9a181a70b1d750858779de4545e22cb0f9250a50",
+    "results/optimization_v30/fp32_mse_seed42/last.pt": "d9d1bb30483bc991a3fc45172d9697909c1d6f7e16e1169dbd47addb6220d24d",
+    "results/optimization_v30/fp32_mse_seed123/last.pt": "e887048c3209d7c5d4b19dda8b92bbd9b12a3427362a0467a71ecfd1789d9072"
+  },
+  "artifact_sha256": {
+    "submission/AD_HW2_Gradient_AE_唐懷毅_P77151087.docx": "5674784aedb236c511548c7dfcc1f1566dff6159a682c6614667aa8b17428919",
+    "submission/AD_HW2_Gradient_AE.ipynb": "4586b6e43628e2d2b385aea9bdd5484d81203882fe5dbc73d44696f21630b7cd",
+    "AD_HW2_唐懷毅_P77151087.zip": "f127ee9d02320b97c22ce25725d03f4f63e3719ca44a817641aaa96797c3cc45"
+  },
+  "notebook_verification_sha256": "dbb717e0be088cbb1e8f5f6d2136821d01b334f71e7437d053b8d21e71499bdf",
+  "layout_verification_sha256": "b373c3bc74102681271743b47a93fd69d74ac37394cc917d4b1963d8074d6895"
+}

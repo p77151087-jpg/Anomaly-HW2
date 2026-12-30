@@ -1,0 +1,2603 @@
+{
+  "passed": true,
+  "experiments": [
+    {
+      "name": "weak_finetune",
+      "variant": "weak_finetune",
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192654,
+        "fp": 19965,
+        "fn": 22857,
+        "tn": 91514924,
+        "precision": 0.9060996430234363,
+        "recall": 0.893940448515389,
+        "f1": 0.8999789783476981,
+        "iou": 0.818147072313102,
+        "accuracy": 0.9995332772391183
+      },
+      "fitting": {
+        "tp": 790508,
+        "fp": 56775,
+        "fn": 71536,
+        "tn": 366082781,
+        "precision": 0.9329916922681087,
+        "recall": 0.9170158367786331,
+        "f1": 0.9249347842747467,
+        "iou": 0.8603522565380124,
+        "accuracy": 0.9996503802708218
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference_from_baseline": 0.0006985204190731453,
+      "paired_baseline_difference_95": [
+        -0.0004090231477744482,
+        0.0018182627936916733
+      ],
+      "precise_control_f1": 0.899280457928625,
+      "difference_from_precise_control": 0.0006985204190731453,
+      "paired_target_alignment_difference_95": [
+        -0.0004090231477744482,
+        0.0018182627936916733
+      ],
+      "selected_epochs": [
+        0,
+        0,
+        80,
+        10,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.06854023047913038,
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    },
+    {
+      "name": "weak_frozen",
+      "variant": "weak_frozen",
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192459,
+        "fp": 19819,
+        "fn": 23052,
+        "tn": 91515070,
+        "precision": 0.9066365803333365,
+        "recall": 0.8930356223116221,
+        "f1": 0.8997847069466489,
+        "iou": 0.8178260315301916,
+        "accuracy": 0.9995327431815011
+      },
+      "fitting": {
+        "tp": 790077,
+        "fp": 56294,
+        "fn": 71967,
+        "tn": 366083262,
+        "precision": 0.9334877967227138,
+        "recall": 0.9165158622993722,
+        "f1": 0.9249239792439191,
+        "iou": 0.860333559103511,
+        "accuracy": 0.9996505165100098
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference_from_baseline": 0.0005042490180239279,
+      "paired_baseline_difference_95": [
+        -0.0009817926828435603,
+        0.001997034349637102
+      ],
+      "precise_control_f1": 0.8991441501366513,
+      "difference_from_precise_control": 0.0006405568099976389,
+      "paired_target_alignment_difference_95": [
+        -0.0008323996823210361,
+        0.0021442772831558542
+      ],
+      "selected_epochs": [
+        0,
+        0,
+        170,
+        10,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.06981194124332468,
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    },
+    {
+      "name": "weak_finetune_repeat",
+      "variant": "weak_finetune",
+      "seed": 20261016,
+      "held_out": {
+        "tp": 192686,
+        "fp": 17566,
+        "fn": 22825,
+        "tn": 91517323,
+        "precision": 0.9164526377870366,
+        "recall": 0.8940889328154943,
+        "f1": 0.9051326677048029,
+        "iou": 0.8267053377210106,
+        "accuracy": 0.9995597730364119
+      },
+      "fitting": {
+        "tp": 790193,
+        "fp": 57880,
+        "fn": 71851,
+        "tn": 366081676,
+        "precision": 0.9317511582139745,
+        "recall": 0.9166504261963426,
+        "f1": 0.9241391086106974,
+        "iou": 0.8589763937020884,
+        "accuracy": 0.9996465110778808
+      },
+      "baseline_f1": 0.9050669034180988,
+      "difference_from_baseline": 6.57642867041286e-05,
+      "paired_baseline_difference_95": [
+        -0.0025586380129688307,
+        0.003355668684831485
+      ],
+      "precise_control_f1": 0.9032273242710407,
+      "difference_from_precise_control": 0.0019053434337622521,
+      "paired_target_alignment_difference_95": [
+        -0.0007980566866655408,
+        0.004798410930511052
+      ],
+      "selected_epochs": [
+        0,
+        190,
+        10,
+        180,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.04431580738616758,
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    },
+    {
+      "name": "weak_frozen_repeat",
+      "variant": "weak_frozen",
+      "seed": 20261016,
+      "held_out": {
+        "tp": 192353,
+        "fp": 17501,
+        "fn": 23158,
+        "tn": 91517388,
+        "precision": 0.9166039246333165,
+        "recall": 0.8925437680675232,
+        "f1": 0.9044138563351475,
+        "iou": 0.8255068408493983,
+        "accuracy": 0.9995568520682199
+      },
+      "fitting": {
+        "tp": 789821,
+        "fp": 58476,
+        "fn": 72223,
+        "tn": 366081080,
+        "precision": 0.9310665957795442,
+        "recall": 0.9162188936991615,
+        "f1": 0.9235830749540589,
+        "iou": 0.8580161213227306,
+        "accuracy": 0.9996438734872001
+      },
+      "baseline_f1": 0.9050669034180988,
+      "difference_from_baseline": -0.0006530470829513302,
+      "paired_baseline_difference_95": [
+        -0.004542782873188975,
+        0.0033611710556874915
+      ],
+      "precise_control_f1": 0.9017294707857116,
+      "difference_from_precise_control": 0.0026843855494358415,
+      "paired_target_alignment_difference_95": [
+        0.0004287973941945328,
+        0.0051686570522889025
+      ],
+      "selected_epochs": [
+        0,
+        60,
+        10,
+        200,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.045425771403469484,
+      "supports_adoption_this_split": false,
+      "supports_adoption_both_splits": false
+    }
+  ],
+  "pretraining": [
+    {
+      "checkpoint": "encoders_20261006/fold_0/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6419417922857338,
+      "synthetic_held_f1": 0.6290122699540096,
+      "proxy_area_over_precise_support_quantiles": [
+        0.12884060591459273,
+        4.563385009765625,
+        20.514149856567386
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5902537869553175,
+        1.8399803980083753,
+        10.281699802654133
+      ],
+      "real_fitting_leave_one_out_distance_95": 1.9727856670027237,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.47710683477106836,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.1272273403209538,
+            0.20112081773156973,
+            0.3653156339310688
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.026616959481556228,
+            0.11087235183951122,
+            0.33317982485812675
+          ],
+          "synthetic_positive": [
+            0.013283394426027178,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.002531045661181226,
+            0.023936816126109588,
+            0.09843111278083985
+          ],
+          "synthetic_positive": [
+            0.0017276240581526375,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.05468984033499881,
+            0.1279299662834937,
+            0.3419935498454469
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.037453417211180604,
+            0.06485858122321403,
+            0.14103041696855836
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.022331152980476627,
+            0.11087235183951122,
+            0.33317982485812675
+          ],
+          "synthetic_positive": [
+            -0.47124730715860885,
+            -0.01600592006387233,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.0789202479715244,
+            -0.009575167644410156,
+            0.058991786965319315
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463923
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.03238953653699348,
+            0.05950344167818497,
+            0.13119575394380403
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_0/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6421861697622429,
+      "synthetic_held_f1": 0.6261661207270532,
+      "proxy_area_over_precise_support_quantiles": [
+        0.18238236755132675,
+        4.472171783447266,
+        20.50106029510498
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.4944172977270084,
+        1.5975956685833625,
+        6.320128994153633
+      ],
+      "real_fitting_leave_one_out_distance_95": 1.870937822714315,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.42203052422030524,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12555765398941857,
+            0.19272350455007448,
+            0.36147311403539456
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.02639864632790914,
+            0.11089663757150037,
+            0.31151765930866926
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.002454192149326439,
+            0.02498584096450633,
+            0.10079595803140437
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.057126978424479266,
+            0.13123781530392067,
+            0.323401951395239
+          ],
+          "synthetic_positive": [
+            0.027953404355095298,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.035683259346273095,
+            0.06362757361116388,
+            0.14257223829539958
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.016506909117944887,
+            0.10983005306596942,
+            0.29015314521857083
+          ],
+          "synthetic_positive": [
+            -0.47124730715860885,
+            -0.01600592006387233,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.08824925877227786,
+            -0.007123923119251176,
+            0.06642105853695096
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.0321384065769095,
+            0.058314724542058195,
+            0.13179816019275664
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_1/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6341618886229756,
+      "synthetic_held_f1": 0.6148639888598113,
+      "proxy_area_over_precise_support_quantiles": [
+        0.1720344305038452,
+        4.791217803955078,
+        19.982921981811533
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5494057286188349,
+        1.7670159165138128,
+        6.618932609352491
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.6643811728782354,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.30524220305242206,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.1234514435166457,
+            0.19802930037747876,
+            0.3653156339310688
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.022113522083574443,
+            0.1100513008877928,
+            0.2594337075436808
+          ],
+          "synthetic_positive": [
+            0.013283394426027188,
+            0.16575990528405274,
+            0.603277292510873
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.004249049541308829,
+            0.026521644687948112,
+            0.10054279508808449
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.058163150812911735,
+            0.1315917137231486,
+            0.2971132423977437
+          ],
+          "synthetic_positive": [
+            0.027953404355095295,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.037814332458277436,
+            0.0651291724532943,
+            0.14714145063853834
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.014327119719571308,
+            0.10983005306596942,
+            0.2486945798622955
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.09017849837951139,
+            -0.004507054776250973,
+            0.07570376879027144
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.03349141743814358,
+            0.06016150542897179,
+            0.13652807976891698
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_1/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6085811588713973,
+      "synthetic_held_f1": 0.5866493234816891,
+      "proxy_area_over_precise_support_quantiles": [
+        0.1842828571796417,
+        3.494797468185425,
+        19.676892089843754
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5181817724583269,
+        1.5011077472371772,
+        5.577744039274411
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.1430376980460917,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.3344392833443928,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.1253642159243012,
+            0.20261490674029894,
+            0.36147311403539456
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.026858771589225332,
+            0.1100513008877928,
+            0.35366726631194345
+          ],
+          "synthetic_positive": [
+            0.01328339442602716,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.003400777212490496,
+            0.026983138208823705,
+            0.11142289409583267
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461059
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.05808092033662437,
+            0.1327893589716591,
+            0.3600440910600794
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257474
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03762042275809533,
+            0.0651291724532943,
+            0.14231525473065265
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.016506909117944873,
+            0.109423920324776,
+            0.3092535520718363
+          ],
+          "synthetic_positive": [
+            -0.47124730715860874,
+            -0.01600592006387233,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.08824925877227786,
+            -0.007013171390274941,
+            0.07841954171413594
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.032889511041623014,
+            0.06105606915586167,
+            0.13143169304106248
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_2/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6931243133266676,
+      "synthetic_held_f1": 0.6868835893290218,
+      "proxy_area_over_precise_support_quantiles": [
+        0.18705528676509856,
+        5.23469352722168,
+        20.677617263793948
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5558278336189209,
+        1.6748079861289191,
+        6.31713255697668
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.4753639890110537,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.3417385534173855,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.1206534214486877,
+            0.19443176313308447,
+            0.3448626873668423
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.04596912021404245,
+            0.10507333147289954,
+            0.30930507348335595
+          ],
+          "synthetic_positive": [
+            0.013283394426027188,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.002389220139329639,
+            0.02646010010074918,
+            0.09972071681569748
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.06206268655525156,
+            0.12520156749308795,
+            0.3385278564798576
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257474
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.037814332458277436,
+            0.06449892166455946,
+            0.13490590619088388
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.04144963724431792,
+            0.1028309544827113,
+            0.2896059480966399
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.07404715270506632,
+            0.0018805897346711774,
+            0.0820793679453648
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120497,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.03198796103745424,
+            0.05970463787459304,
+            0.12794968502727494
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_2/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6265484229197009,
+      "synthetic_held_f1": 0.6137106845023917,
+      "proxy_area_over_precise_support_quantiles": [
+        0.17091061919927597,
+        4.216064929962158,
+        20.214220809936524
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5035016909813191,
+        1.6743943191962016,
+        5.638884466422264
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.154969295878857,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.39681486396814863,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12163208226784045,
+            0.19802930037747876,
+            0.35204631624304666
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.03729382459496148,
+            0.10883214841689057,
+            0.2901479930774189
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.0024541921493264323,
+            0.026983138208823705,
+            0.11142289409583267
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461056
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.05808092033662438,
+            0.13261607571387357,
+            0.3053460241956359
+          ],
+          "synthetic_positive": [
+            0.02795340435509531,
+            0.18604460516571808,
+            0.6473689506257474
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03715535273357285,
+            0.06403270982286052,
+            0.14231525473065265
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.026469152816399912,
+            0.10762367132773759,
+            0.2851637348238936
+          ],
+          "synthetic_positive": [
+            -0.47124730715860874,
+            -0.01600592006387233,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.08824925877227786,
+            -0.00337860418274358,
+            0.07390984315715704
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.032705245841225236,
+            0.05935168433087519,
+            0.13144871796122592
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_3/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6875099744835266,
+      "synthetic_held_f1": 0.6755526022108108,
+      "proxy_area_over_precise_support_quantiles": [
+        0.1654340073466301,
+        4.937664031982422,
+        18.913019752502443
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5923062933749185,
+        1.6982215815852322,
+        6.7313014020555455
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.40332752580178,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.32050431320504313,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12697038900926783,
+            0.2036262521982113,
+            0.34908466761309004
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.048503055448773945,
+            0.1120793642094336,
+            0.36358219090499255
+          ],
+          "synthetic_positive": [
+            0.013283394426027164,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.002620541409324805,
+            0.025058835332784857,
+            0.10662051594205596
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461056
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.06059346325573877,
+            0.13222238177549334,
+            0.3732251171545333
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03669313530475929,
+            0.06863394353376435,
+            0.1410050459626494
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.03644775971478906,
+            0.11049050483030695,
+            0.33313345558775903
+          ],
+          "synthetic_positive": [
+            -0.47124730715860885,
+            -0.016005920063872303,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.07395882076483187,
+            -0.004519966605869952,
+            0.08421554094603903
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120497,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.033296306681688294,
+            0.06320175902900244,
+            0.12811469573228157
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_3/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 38,
+      "synthetic_fitting_f1": 0.6200246664058054,
+      "synthetic_held_f1": 0.5977206336866318,
+      "proxy_area_over_precise_support_quantiles": [
+        0.19726625531911848,
+        3.379199504852295,
+        20.21183433532715
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5185758129746917,
+        1.5644646153978952,
+        6.180975099242345
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.191800356859952,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.33311214333112144,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12555765398941857,
+            0.2036262521982113,
+            0.34589776949844825
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.03733122397431383,
+            0.11322398707564774,
+            0.35366726631194345
+          ],
+          "synthetic_positive": [
+            0.013283394426027178,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.002813343633536496,
+            0.023795439397003612,
+            0.11142289409583267
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.062060290687521974,
+            0.1333528652258809,
+            0.3600440910600794
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.035683259346273095,
+            0.0661644214825899,
+            0.13968483644507118
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.026469152816399912,
+            0.11109359966133461,
+            0.2901479930774189
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.07488452839236041,
+            -0.00435459664708779,
+            0.08992487185820988
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120497,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.0321384065769095,
+            0.061690559442988895,
+            0.128317444729864
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_4/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 35,
+      "synthetic_fitting_f1": 0.5921637405177652,
+      "synthetic_held_f1": 0.5738148542454367,
+      "proxy_area_over_precise_support_quantiles": [
+        0.18307380825281144,
+        3.095458745956421,
+        19.614481925964363
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.56414403527927,
+        1.6843706301066939,
+        7.0103653033434385
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.0713865852412137,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.40809555408095555,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12486508835727467,
+            0.21363316425412476,
+            0.35298071951083687
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.03515629709721551,
+            0.1100513008877928,
+            0.3002008387896638
+          ],
+          "synthetic_positive": [
+            0.013283394426027184,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.003338748852933403,
+            0.028406338714370073,
+            0.11583992043342053
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461059
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.06984302188731416,
+            0.13495417880648697,
+            0.315038451353645
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.038215211899488594,
+            0.0661644214825899,
+            0.14658400485294212
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.014327119719571303,
+            0.10983005306596942,
+            0.2872579314987888
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.08920348771989992,
+            -0.005421306285323054,
+            0.09575447425459292
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120497,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.034894664442604306,
+            0.06197055671044888,
+            0.1377652317018578
+          ],
+          "synthetic_positive": [
+            0.015737407211371263,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261006/fold_4/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 37,
+      "synthetic_fitting_f1": 0.5619028805225412,
+      "synthetic_held_f1": 0.5438020935974868,
+      "proxy_area_over_precise_support_quantiles": [
+        0.16575483977794647,
+        2.453948974609375,
+        20.408676528930673
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5308496902745851,
+        1.6227071533061965,
+        6.587721196225252
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.1110432433949766,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.38686131386861317,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12924201992089818,
+            0.20046561729902074,
+            0.34589776949844825
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.027569359796919927,
+            0.10983005306596942,
+            0.2901479930774189
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.003400777212490496,
+            0.025802534238749397,
+            0.11465703775288179
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461056
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.06200284469335267,
+            0.1336743673709332,
+            0.30781140669078577
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03715590288022738,
+            0.06492655013851761,
+            0.14227143208408258
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.011829246207153813,
+            0.10899181017700932,
+            0.2665662973756545
+          ],
+          "synthetic_positive": [
+            -0.47124730715860874,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.0771266371663817,
+            -0.004519966605869952,
+            0.07841954171413594
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120493,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.03274521926223864,
+            0.05969989358541078,
+            0.13144871796122592
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_0/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6709654817819579,
+      "synthetic_held_f1": 0.662553454938562,
+      "proxy_area_over_precise_support_quantiles": [
+        0.17602830231189728,
+        5.8902435302734375,
+        21.684859848022473
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5782269757811253,
+        1.6933125332748973,
+        5.945843340972194
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.182676475750899,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.38885202388852025,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.13123296248339686,
+            0.20419394334569846,
+            0.3701097280914745
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.026616959481556242,
+            0.1015547524813464,
+            0.29831606178225817
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.0030968353141020504,
+            0.027531215152910606,
+            0.11286709934668152
+          ],
+          "synthetic_positive": [
+            0.001727624058152645,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.05584844525651783,
+            0.12520156749308795,
+            0.3320235162832843
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.037814332458277436,
+            0.07086473901118386,
+            0.14658400485294212
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.01757181733944578,
+            0.10054715976203041,
+            0.2762442014707859
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.09017849837951139,
+            0.0018805897346711774,
+            0.09485418789279064
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120497,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.034933580485975904,
+            0.0648449440208709,
+            0.13765534973183194
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_0/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6785372210769147,
+      "synthetic_held_f1": 0.6599297160055824,
+      "proxy_area_over_precise_support_quantiles": [
+        0.18065407127141953,
+        5.6443891525268555,
+        20.828151321411134
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.492191632959339,
+        1.7704075980847145,
+        5.636770306768838
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.1522794956358022,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.4107498341074983,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.1309256121511699,
+            0.1994641218335124,
+            0.36147311403539456
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.026858771589225332,
+            0.10840003826912388,
+            0.2665662973756545
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.002813343633536496,
+            0.02674195858278404,
+            0.1141854773430646
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461059
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.05808092033662437,
+            0.1315917137231486,
+            0.30462331972935003
+          ],
+          "synthetic_positive": [
+            0.027953404355095298,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03715590288022738,
+            0.0661644214825899,
+            0.14401416920547264
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092888,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.018512849874627486,
+            0.10762367132773759,
+            0.2642858462583228
+          ],
+          "synthetic_positive": [
+            -0.47124730715860874,
+            -0.016005920063872303,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.08824925877227786,
+            -0.00337860418274358,
+            0.08992487185820988
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.032889511041623014,
+            0.061690559442988895,
+            0.13416092741652472
+          ],
+          "synthetic_positive": [
+            0.015737407211371252,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_1/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6533908454495401,
+      "synthetic_held_f1": 0.6379177972303746,
+      "proxy_area_over_precise_support_quantiles": [
+        0.20284482985734936,
+        3.5871012210845947,
+        20.19506587982178
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5598633089460078,
+        1.5901985244194414,
+        6.5607850076201535
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.224268645983089,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.34970139349701396,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12555651671344392,
+            0.20046561729902074,
+            0.32231953858141643
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.026946049071533373,
+            0.1216678971502653,
+            0.34408624191048065
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.004042576464411435,
+            0.023473113149148732,
+            0.10767706976241632
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461059
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.07251785536186911,
+            0.13630341780785832,
+            0.35649267854934613
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.037453417211180604,
+            0.06398040454901432,
+            0.13460091603778135
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.0064686156683410505,
+            0.11905589030414926,
+            0.2765593060931311
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872303,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.07529971952302639,
+            -0.0050063700402130365,
+            0.06838827985835497
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.03238953653699348,
+            0.05884156626235125,
+            0.12441742829800188
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_1/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.6121478042454246,
+      "synthetic_held_f1": 0.5974764150600191,
+      "proxy_area_over_precise_support_quantiles": [
+        0.20807146281003952,
+        3.094609498977661,
+        20.11984901428223
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5224360209155626,
+        1.5301910705509796,
+        5.650590335660972
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.0586884494976663,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.3596549435965494,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12555765398941857,
+            0.20112081773156973,
+            0.35204631624304666
+          ],
+          "synthetic_positive": [
+            0.06642400413713193,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.02639864632790914,
+            0.1100513008877928,
+            0.3125091517679741
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.0026159206648650062,
+            0.025423092931670187,
+            0.11418547734306458
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461059
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.05808092033662437,
+            0.13222238177549334,
+            0.35405789342860694
+          ],
+          "synthetic_positive": [
+            0.02795340435509531,
+            0.18604460516571808,
+            0.6473689506257474
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03769790135742689,
+            0.06492655013851761,
+            0.14231525473065265
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.0118292462071538,
+            0.109423920324776,
+            0.2901479930774189
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872303,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.08217609410319683,
+            -0.004519966605869952,
+            0.07030548462915447
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120493,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.032741752704819715,
+            0.05970463787459304,
+            0.13144871796122592
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_2/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.560835530952195,
+      "synthetic_held_f1": 0.5498989410872012,
+      "proxy_area_over_precise_support_quantiles": [
+        0.2000509738922119,
+        3.1342687606811523,
+        20.431171798706057
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5355493926318138,
+        1.442778757833539,
+        5.834812816894473
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.319184519756924,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.285335102853351,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.1206534214486877,
+            0.19795093862572086,
+            0.3533930676642059
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.026616959481556235,
+            0.11063093269469837,
+            0.3635821909049925
+          ],
+          "synthetic_positive": [
+            0.013283394426027178,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.0024698017194995582,
+            0.023795439397003612,
+            0.10662051594205596
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461059
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.057646136865388074,
+            0.1351930216940938,
+            0.3846913263031152
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03638111688691172,
+            0.06258145596982995,
+            0.13783362137478478
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.008430426126877272,
+            0.10840003826912388,
+            0.30930507348335595
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.07395882076483187,
+            -0.004710878557343841,
+            0.08421554094603902
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120497,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.032103741002720225,
+            0.05667002725723808,
+            0.12970276298258618
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_2/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.5984022784425502,
+      "synthetic_held_f1": 0.5804144676449323,
+      "proxy_area_over_precise_support_quantiles": [
+        0.18635593056678773,
+        3.4816555976867676,
+        20.566725158691412
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.4885887920477137,
+        1.4683809895560596,
+        5.381991005374764
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.108209410625926,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.3278035832780358,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12163208226784046,
+            0.19625721304453336,
+            0.35418504143154694
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.02639864632790914,
+            0.1120793642094336,
+            0.35366726631194345
+          ],
+          "synthetic_positive": [
+            0.013283394426027184,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.0026154546563256155,
+            0.025058835332784857,
+            0.11142289409583267
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461059
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.05808092033662437,
+            0.1336743673709332,
+            0.3600440910600794
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.035683259346273095,
+            0.06398040454901432,
+            0.14231525473065268
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.0118292462071538,
+            0.109423920324776,
+            0.3092535520718363
+          ],
+          "synthetic_positive": [
+            -0.47124730715860874,
+            -0.016005920063872303,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.08169549392130648,
+            -0.004519966605869952,
+            0.07841954171413594
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120493,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.0321384065769095,
+            0.058799672698987525,
+            0.13144871796122592
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_3/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 39,
+      "synthetic_fitting_f1": 0.6432960678738763,
+      "synthetic_held_f1": 0.628486065332246,
+      "proxy_area_over_precise_support_quantiles": [
+        0.11078605949878692,
+        4.155354976654053,
+        20.39618549346924
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5613321706640962,
+        2.0513535523284996,
+        11.392614963882838
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.224387750577274,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.46914399469143997,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12697038900926783,
+            0.19802930037747876,
+            0.3448626873668423
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.0544396971796557,
+            0.11704093642954934,
+            0.30930507348335595
+          ],
+          "synthetic_positive": [
+            0.01328339442602717,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.003673084941160693,
+            0.027239989076844322,
+            0.10662051594205596
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.07041872181393546,
+            0.13596532046371004,
+            0.3385278564798576
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.03537130379497924,
+            0.06456689057986303,
+            0.13808315877277777
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.0544396971796557,
+            0.11704093642954934,
+            0.30930507348335595
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872303,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.07257646307389125,
+            -0.009575167644410156,
+            0.07570376879027144
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.031670966486410636,
+            0.0595152020403063,
+            0.1297611422301409
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_3/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 39,
+      "synthetic_fitting_f1": 0.6403800522075442,
+      "synthetic_held_f1": 0.6291493462273651,
+      "proxy_area_over_precise_support_quantiles": [
+        0.1397005021572113,
+        4.557061195373535,
+        20.398115539550787
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.569429657975389,
+        1.801457542997313,
+        7.811071889348104
+      ],
+      "real_fitting_leave_one_out_distance_95": 1.9279271936308422,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.46051758460517583,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12555765398941857,
+            0.19802930037747876,
+            0.3393445571663861
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.045458383942727464,
+            0.11322398707564774,
+            0.3092535520718363
+          ],
+          "synthetic_positive": [
+            0.01328339442602717,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.003941877762084418,
+            0.024679394025705646,
+            0.09755800194768971
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.06530866706300505,
+            0.1327893589716591,
+            0.3230868883620036
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.035683259346273095,
+            0.06449892166455946,
+            0.13337145565864272
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.03733122397431383,
+            0.1120793642094336,
+            0.2901479930774189
+          ],
+          "synthetic_positive": [
+            -0.47124730715860874,
+            -0.01600592006387233,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.07337867002081838,
+            -0.007013171390274941,
+            0.07030548462915447
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.0321384065769095,
+            0.0595152020403063,
+            0.1280498299016652
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_4/inner_encoder.pt",
+      "stage": "inner",
+      "real_fitting_defects": 90,
+      "best_epoch": 39,
+      "synthetic_fitting_f1": 0.5718404941465112,
+      "synthetic_held_f1": 0.5617278993606375,
+      "proxy_area_over_precise_support_quantiles": [
+        0.17171197682619094,
+        2.9327821731567383,
+        19.870262718200685
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.5663311185034899,
+        1.611515140274294,
+        6.678621605030048
+      ],
+      "real_fitting_leave_one_out_distance_95": 2.1001885287007083,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.38752488387524886,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12834299648626757,
+            0.21119397505804832,
+            0.34908466761309004
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.026616959481556242,
+            0.1120793642094336,
+            0.30025751234233544
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.603277292510873
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.0025310456611812296,
+            0.026022848133585325,
+            0.12142879776827473
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461057
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.06206268655525156,
+            0.13469372186019304,
+            0.315038451353645
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.039154020251815365,
+            0.06456689057986303,
+            0.14186521907439015
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.014327119719571296,
+            0.11089663757150037,
+            0.2872579314987888
+          ],
+          "synthetic_positive": [
+            -0.47124730715860885,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.09017849837951139,
+            -0.00868424453606914,
+            0.08421554094603903
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120502,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.034416719387622335,
+            0.05950344167818497,
+            0.13269227965794597
+          ],
+          "synthetic_positive": [
+            0.015737407211371252,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    },
+    {
+      "checkpoint": "encoders_20261016/fold_4/outer_encoder.pt",
+      "stage": "outer",
+      "real_fitting_defects": 120,
+      "best_epoch": 33,
+      "synthetic_fitting_f1": 0.5349822190406658,
+      "synthetic_held_f1": 0.5128230421675493,
+      "proxy_area_over_precise_support_quantiles": [
+        0.18828989267349241,
+        1.9683587551116943,
+        20.07114410400392
+      ],
+      "synthetic_nearest_standardized_feature_distance_quantiles": [
+        0.49875374718174004,
+        1.494284169239065,
+        5.432071895798654
+      ],
+      "real_fitting_leave_one_out_distance_95": 1.805852660605298,
+      "synthetic_fraction_above_real_fitting_distance_95": 0.40079628400796286,
+      "input_feature_quantiles_05_50_95": {
+        "short_over_length": {
+          "real_fitting": [
+            0.12163208226784047,
+            0.2011306677239737,
+            0.3545692934211144
+          ],
+          "synthetic_positive": [
+            0.0664240041371319,
+            0.16123559878578014,
+            0.4445191165655723
+          ]
+        },
+        "quadratic_curvature_over_length": {
+          "real_fitting": [
+            0.02759354100768685,
+            0.10944820605676515,
+            0.31151765930866926
+          ],
+          "synthetic_positive": [
+            0.013283394426027174,
+            0.16575990528405274,
+            0.6032772925108731
+          ]
+        },
+        "cubic_curvature_over_length": {
+          "real_fitting": [
+            0.0024541921493264323,
+            0.026921593621624773,
+            0.11465703775288179
+          ],
+          "synthetic_positive": [
+            0.00172762405815264,
+            0.019892196522166717,
+            0.11777262807461056
+          ]
+        },
+        "curve_range_over_length": {
+          "real_fitting": [
+            0.059215872572964616,
+            0.13311086111671144,
+            0.323401951395239
+          ],
+          "synthetic_positive": [
+            0.027953404355095305,
+            0.18604460516571808,
+            0.6473689506257473
+          ]
+        },
+        "local_width_over_length": {
+          "real_fitting": [
+            0.035683259346273095,
+            0.06456689057986303,
+            0.14401416920547264
+          ],
+          "synthetic_positive": [
+            0.02020524673623178,
+            0.04139824669092889,
+            0.17603280721889822
+          ]
+        },
+        "signed_quadratic_over_length": {
+          "real_fitting": [
+            0.016506909117944873,
+            0.10840003826912388,
+            0.2851637348238936
+          ],
+          "synthetic_positive": [
+            -0.4712473071586088,
+            -0.016005920063872317,
+            0.4449673166610763
+          ]
+        },
+        "signed_cubic_over_length": {
+          "real_fitting": [
+            -0.09751526177768807,
+            -0.004710878557343841,
+            0.07841954171413594
+          ],
+          "synthetic_positive": [
+            -0.07901253290107274,
+            -0.0005500986512120493,
+            0.07837887969463922
+          ]
+        },
+        "inverse_length": {
+          "real_fitting": [
+            0.03274521926223864,
+            0.05969989358541078,
+            0.13416092741652472
+          ],
+          "synthetic_positive": [
+            0.01573740721137126,
+            0.02820599797268463,
+            0.12459034409324926
+          ]
+        }
+      }
+    }
+  ],
+  "adopt_candidate": false,
+  "restored_predictions_verified": 1400,
+  "fold_encoders_verified": 20,
+  "identical_round8_synthetic_crops_verified": 1697,
+  "fold_only_proxy_rules_verified": true,
+  "initial_heads_preserve_teacher_verified": true,
+  "matched_freeze_status_verified": true,
+  "prediction_inputs_stripped_of_labels_verified": true,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 4,
+  "source_sha256": {
+    "weak_synthetic_v9.py": "17bbb9eaf573d001b2797b04c1ab1738bf036af5ac36949bf23b007155ffb75f",
+    "weak_transfer_v9.py": "b178b229a00099a9442aef9e92129a915e5dd26cb938a3bfe5065fbcaf3e2532",
+    "weak_replay_v9.py": "8ba8dd0906eb17c2945e06697b75f3cf80d4ebe2a90b0c9a9bbaa2a3479e6f2f",
+    "scripts/check_round9.py": "02046853fc3581931e9c02c1ec3b303a4ed5d439e46e10540f9024b6b0bcbded",
+    "scripts/run_round9.py": "c0f06d6a2617ab31c54563247b8817efe9a78e63e7ed4833e0b46636885c49c7"
+  },
+  "checkpoint_sha256": {
+    "encoders_20261006/fold_4/inner_encoder.pt": "f190d52267383aaded9991508d0391e2091d38abce17ed5fe7bfdca2e4f0464c",
+    "encoders_20261016/fold_1/inner_encoder.pt": "94c6138548d0afd881a3df675696d6f0b26828b796daf379e59916f6b2d8b376",
+    "encoders_20261006/fold_1/inner_encoder.pt": "ae6285963cfef1a1484b324b3cf0496a5a57e344444eaa6493df5307348a4056",
+    "encoders_20261016/fold_2/inner_encoder.pt": "fd40638d6bae30244e5bee3f5972d43f68d3ec3a8f292a275c3e096746021531",
+    "encoders_20261006/fold_2/inner_encoder.pt": "a637f1411bae0e8e555b858d2182b11dacf0ef4101d084fc6b1e7f90e653d1aa",
+    "encoders_20261006/fold_0/inner_encoder.pt": "f38bf7b63ea2f79c88851c25aa48e8dc02699705a17f7c90fc3fe2ba79a794e0",
+    "encoders_20261016/fold_0/inner_encoder.pt": "3fe3bee7fe8629dda4cee2159718ee17cba5732696b357dbdfa964a258cdc417",
+    "encoders_20261006/fold_3/outer_encoder.pt": "9a96cac758f24a33c36abd251eb0a57351233c2282fceef15d9a50d59825120f",
+    "encoders_20261016/fold_3/outer_encoder.pt": "98d293e5565934e07674ba9a9317dd82b5750e04972b66fdeca9a84fa2cab7cf",
+    "encoders_20261016/fold_4/outer_encoder.pt": "7e1910f5c6c870747f125c560f32a3eaa4b5cf69d0ca7cd6ef00fd89cc4b1168",
+    "encoders_20261006/fold_4/outer_encoder.pt": "7af171099b914b0e1bc2b8b75cc564d1a7f7375aa576c071e619c725d12a43da",
+    "encoders_20261016/fold_1/outer_encoder.pt": "3b5bc8d2363f15a58d7c787923461aef650adcbeee223aaf9446006c62ea0b4e",
+    "encoders_20261006/fold_1/outer_encoder.pt": "d377e5ff394b035332dba16eb60661839aa21e33cd3ee7729b07f0b97704dfbb",
+    "encoders_20261006/fold_3/inner_encoder.pt": "533e4d713fde6d4574048f79bb16fb9823f0a75bc3b099ec3e9278257278be20",
+    "encoders_20261016/fold_2/outer_encoder.pt": "0ee00d5d8e56aa3e251addb9d30baee6f618073d854a7dbcd080446b96bd4811",
+    "encoders_20261006/fold_0/outer_encoder.pt": "144eee1d569f4607ac9c374a5216c00aef57d090258d25497d6a81e5b292a09a",
+    "encoders_20261006/fold_2/outer_encoder.pt": "afdb430b732e48eac9526e2fc6bc18b6952dea47de205ea81afa432719fcf2fc",
+    "encoders_20261016/fold_3/inner_encoder.pt": "d83d4b43e1c4b433071058aef759efe52c5cc38b0cd0c13b5f47be643dcb0075",
+    "encoders_20261016/fold_4/inner_encoder.pt": "f46eec1e589326941f1231434491c3648b285d81d66969a63c620cc8fca8d7aa",
+    "encoders_20261016/fold_0/outer_encoder.pt": "50379b2fca79cf70d7a08985f2bc90d351919afd771f8fd188346da8d9723420"
+  },
+  "limitations": "Proxy ellipses inherit the existing teacher bias. Real labels supervise each proxy rule. The synthetic held backgrounds were previously used by the AEs. Same real validation images reused during development; paired image bootstrap ignores fold dependence and adaptive selection. No proof of absence of overfitting; no new official Test score."
+}

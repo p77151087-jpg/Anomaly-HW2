@@ -1,0 +1,922 @@
+{
+  "passed": true,
+  "adopt_candidate": false,
+  "selected_variant": null,
+  "primary_variant": "ellipse_inner_selected",
+  "primary_improves_f1_both_splits": false,
+  "primary_passes_unet_advance_gate": false,
+  "experiments": [
+    {
+      "variant": "ae_geometry",
+      "fold_seed": 20261006,
+      "held_out": {
+        "tp": 192726,
+        "fp": 22425,
+        "fn": 22785,
+        "tn": 91512464,
+        "precision": 0.895770877197875,
+        "recall": 0.894274538190626,
+        "f1": 0.8950220822826254,
+        "iou": 0.8099909219285858,
+        "accuracy": 0.9995072501046317
+      },
+      "pooled_fitting": {
+        "tp": 797150,
+        "fp": 51356,
+        "fn": 64894,
+        "tn": 366088200,
+        "precision": 0.9394747945211938,
+        "recall": 0.9247207799137863,
+        "f1": 0.9320394025313495,
+        "iou": 0.8727282680096343,
+        "accuracy": 0.9996832438877651
+      },
+      "maximum_fold_fit_minus_held": 0.07999849421355487,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 0,
+        "fn": 0,
+        "tn": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0,
+        "accuracy": 1.0
+      }
+    },
+    {
+      "variant": "plain_unet",
+      "fold_seed": 20261006,
+      "held_out": {
+        "tp": 153796,
+        "fp": 46025,
+        "fn": 61715,
+        "tn": 91488864,
+        "precision": 0.7696688536239935,
+        "recall": 0.7136341068437342,
+        "f1": 0.7405930677145031,
+        "iou": 0.5880490639911905,
+        "accuracy": 0.9988257271902902
+      },
+      "pooled_fitting": {
+        "tp": 636090,
+        "fp": 158178,
+        "fn": 225954,
+        "tn": 365981378,
+        "precision": 0.8008505945096617,
+        "recall": 0.7378857691718752,
+        "f1": 0.7680799269702809,
+        "iou": 0.6234819480466016,
+        "accuracy": 0.9989533233642578
+      },
+      "maximum_fold_fit_minus_held": 0.1449016117616253,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 5,
+        "fn": 0,
+        "tn": 195,
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1": 0.9836065573770492,
+        "iou": 0.967741935483871,
+        "accuracy": 0.9857142857142858
+      },
+      "difference_from_plain_unet": 0.0,
+      "paired_plain_unet_difference_95": [
+        0.0,
+        0.0
+      ],
+      "difference_from_frozen_ae": -0.1544290145681223,
+      "paired_frozen_ae_difference_95": [
+        -0.20748720414317287,
+        -0.10932461075453002
+      ],
+      "selections": [
+        {
+          "family": "plain_unet",
+          "threshold": 0.65
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.9
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.2
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.9
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.65
+        }
+      ],
+      "selected_epochs": [
+        50,
+        80,
+        80,
+        70,
+        80
+      ],
+      "passes_unet_advance_gate": false
+    },
+    {
+      "variant": "binary_moments",
+      "fold_seed": 20261006,
+      "held_out": {
+        "tp": 155423,
+        "fp": 44265,
+        "fn": 60088,
+        "tn": 91490624,
+        "precision": 0.7783291935419254,
+        "recall": 0.7211836054772146,
+        "f1": 0.7486675064246301,
+        "iou": 0.5982962244395171,
+        "accuracy": 0.9988626425606864
+      },
+      "pooled_fitting": {
+        "tp": 642586,
+        "fp": 151287,
+        "fn": 219458,
+        "tn": 365988269,
+        "precision": 0.8094317353027499,
+        "recall": 0.7454213474022208,
+        "f1": 0.7761089474895179,
+        "iou": 0.6341323812258778,
+        "accuracy": 0.9989898000444685
+      },
+      "maximum_fold_fit_minus_held": 0.1336904942543311,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 5,
+        "fn": 0,
+        "tn": 195,
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1": 0.9836065573770492,
+        "iou": 0.967741935483871,
+        "accuracy": 0.9857142857142858
+      },
+      "difference_from_plain_unet": 0.00807443871012703,
+      "paired_plain_unet_difference_95": [
+        0.0028180656651589945,
+        0.013147539600769744
+      ],
+      "difference_from_frozen_ae": -0.14635457585799527,
+      "paired_frozen_ae_difference_95": [
+        -0.19717649407882695,
+        -0.101483840396725
+      ],
+      "selections": [
+        {
+          "family": "binary_moments",
+          "threshold": 0.65,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.5,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            0.8
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.2,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.95,
+          "component_policy": "all",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.8,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "selected_epochs": [
+        50,
+        80,
+        80,
+        70,
+        80
+      ],
+      "passes_unet_advance_gate": false
+    },
+    {
+      "variant": "probability_moments",
+      "fold_seed": 20261006,
+      "held_out": {
+        "tp": 155533,
+        "fp": 46506,
+        "fn": 59978,
+        "tn": 91488383,
+        "precision": 0.7698167185543385,
+        "recall": 0.7216940202588267,
+        "f1": 0.7449790444258173,
+        "iou": 0.5935988886217306,
+        "accuracy": 0.9988394165039063
+      },
+      "pooled_fitting": {
+        "tp": 644049,
+        "fp": 158774,
+        "fn": 217995,
+        "tn": 365980782,
+        "precision": 0.8022303795481694,
+        "recall": 0.7471184765510809,
+        "f1": 0.7736942350349908,
+        "iou": 0.6309146194522433,
+        "accuracy": 0.9989733859470913
+      },
+      "maximum_fold_fit_minus_held": 0.134788702677196,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 7,
+        "fn": 0,
+        "tn": 193,
+        "precision": 0.9554140127388535,
+        "recall": 1.0,
+        "f1": 0.9771986970684039,
+        "iou": 0.9554140127388535,
+        "accuracy": 0.98
+      },
+      "difference_from_plain_unet": 0.004385976711314243,
+      "paired_plain_unet_difference_95": [
+        -0.001995163587940102,
+        0.010376845791616466
+      ],
+      "difference_from_frozen_ae": -0.15004303785680806,
+      "paired_frozen_ae_difference_95": [
+        -0.20175325261429286,
+        -0.10528011195256144
+      ],
+      "selections": [
+        {
+          "family": "probability_moments",
+          "threshold": 0.5,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.5,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            0.8
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.65,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.2
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.95,
+          "component_policy": "all",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.65,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "selected_epochs": [
+        50,
+        80,
+        80,
+        70,
+        80
+      ],
+      "passes_unet_advance_gate": false
+    },
+    {
+      "variant": "ellipse_inner_selected",
+      "fold_seed": 20261006,
+      "held_out": {
+        "tp": 155779,
+        "fp": 44966,
+        "fn": 59732,
+        "tn": 91489923,
+        "precision": 0.7760043836708261,
+        "recall": 0.7228354933158865,
+        "f1": 0.7484768988314883,
+        "iou": 0.5980528031265716,
+        "accuracy": 0.998858882359096
+      },
+      "pooled_fitting": {
+        "tp": 644331,
+        "fp": 153149,
+        "fn": 217713,
+        "tn": 365986407,
+        "precision": 0.8079588202838943,
+        "recall": 0.7474456060247505,
+        "f1": 0.7765250758651276,
+        "iou": 0.6346881824441264,
+        "accuracy": 0.9989894812447684
+      },
+      "maximum_fold_fit_minus_held": 0.1336904942543311,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 5,
+        "fn": 0,
+        "tn": 195,
+        "precision": 0.967741935483871,
+        "recall": 1.0,
+        "f1": 0.9836065573770492,
+        "iou": 0.967741935483871,
+        "accuracy": 0.9857142857142858
+      },
+      "difference_from_plain_unet": 0.007883831116985207,
+      "paired_plain_unet_difference_95": [
+        0.00268653009814013,
+        0.012840452872862998
+      ],
+      "difference_from_frozen_ae": -0.1465451834511371,
+      "paired_frozen_ae_difference_95": [
+        -0.1972937139998111,
+        -0.10166330166356262
+      ],
+      "selections": [
+        {
+          "family": "binary_moments",
+          "threshold": 0.65,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.5,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            0.8
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.2,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.95,
+          "component_policy": "all",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.65,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "selected_epochs": [
+        50,
+        80,
+        80,
+        70,
+        80
+      ],
+      "passes_unet_advance_gate": false
+    },
+    {
+      "variant": "ae_geometry",
+      "fold_seed": 20261016,
+      "held_out": {
+        "tp": 191955,
+        "fp": 17515,
+        "fn": 23556,
+        "tn": 91517374,
+        "precision": 0.9163842077624481,
+        "recall": 0.8906969945849632,
+        "f1": 0.9033580324767461,
+        "iou": 0.8237492811960897,
+        "accuracy": 0.9995523616245815
+      },
+      "pooled_fitting": {
+        "tp": 796357,
+        "fp": 53137,
+        "fn": 65687,
+        "tn": 366086419,
+        "precision": 0.9374486458997945,
+        "recall": 0.92380087327329,
+        "f1": 0.9305747228516107,
+        "iou": 0.8701633884444716,
+        "accuracy": 0.9996762302943638
+      },
+      "maximum_fold_fit_minus_held": 0.048162142298453836,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 0,
+        "fn": 0,
+        "tn": 200,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "iou": 1.0,
+        "accuracy": 1.0
+      }
+    },
+    {
+      "variant": "plain_unet",
+      "fold_seed": 20261016,
+      "held_out": {
+        "tp": 162933,
+        "fp": 54008,
+        "fn": 52578,
+        "tn": 91480881,
+        "precision": 0.7510475198325812,
+        "recall": 0.7560310146581845,
+        "f1": 0.7535310277209957,
+        "iou": 0.6045325190431844,
+        "accuracy": 0.9988383047921316
+      },
+      "pooled_fitting": {
+        "tp": 666640,
+        "fp": 205984,
+        "fn": 195404,
+        "tn": 365933572,
+        "precision": 0.7639487339335155,
+        "recall": 0.7733247954860772,
+        "f1": 0.7686081717077851,
+        "iou": 0.624178392326793,
+        "accuracy": 0.9989063044956752
+      },
+      "maximum_fold_fit_minus_held": 0.08280276557389865,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 13,
+        "fn": 0,
+        "tn": 187,
+        "precision": 0.9202453987730062,
+        "recall": 1.0,
+        "f1": 0.9584664536741214,
+        "iou": 0.9202453987730062,
+        "accuracy": 0.9628571428571429
+      },
+      "difference_from_plain_unet": 0.0,
+      "paired_plain_unet_difference_95": [
+        0.0,
+        0.0
+      ],
+      "difference_from_frozen_ae": -0.1498270047557504,
+      "paired_frozen_ae_difference_95": [
+        -0.19407973880858767,
+        -0.1125963376408508
+      ],
+      "selections": [
+        {
+          "family": "plain_unet",
+          "threshold": 0.8
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.35
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.65
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.2
+        },
+        {
+          "family": "plain_unet",
+          "threshold": 0.2
+        }
+      ],
+      "selected_epochs": [
+        80,
+        80,
+        50,
+        80,
+        70
+      ],
+      "passes_unet_advance_gate": false
+    },
+    {
+      "variant": "binary_moments",
+      "fold_seed": 20261016,
+      "held_out": {
+        "tp": 165064,
+        "fp": 56206,
+        "fn": 50447,
+        "tn": 91478683,
+        "precision": 0.7459845437700546,
+        "recall": 0.7659191410183239,
+        "f1": 0.7558204225916421,
+        "iou": 0.607484993577877,
+        "accuracy": 0.9988375745500837
+      },
+      "pooled_fitting": {
+        "tp": 677930,
+        "fp": 225362,
+        "fn": 184114,
+        "tn": 365914194,
+        "precision": 0.7505103554553788,
+        "recall": 0.7864215747688053,
+        "f1": 0.7680464228905999,
+        "iou": 0.623437796002597,
+        "accuracy": 0.9988842664446149
+      },
+      "maximum_fold_fit_minus_held": 0.0797408899319818,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 12,
+        "fn": 0,
+        "tn": 188,
+        "precision": 0.9259259259259259,
+        "recall": 1.0,
+        "f1": 0.9615384615384616,
+        "iou": 0.9259259259259259,
+        "accuracy": 0.9657142857142857
+      },
+      "difference_from_plain_unet": 0.0022893948706463885,
+      "paired_plain_unet_difference_95": [
+        -0.00800231487177119,
+        0.011435336644888926
+      ],
+      "difference_from_frozen_ae": -0.147537609885104,
+      "paired_frozen_ae_difference_95": [
+        -0.19188226196739958,
+        -0.10685863768711175
+      ],
+      "selections": [
+        {
+          "family": "binary_moments",
+          "threshold": 0.8,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.2,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            0.8
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.8,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.2,
+          "component_policy": "all",
+          "axis_scale": [
+            1.0,
+            1.2
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.35,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "selected_epochs": [
+        80,
+        80,
+        50,
+        80,
+        70
+      ],
+      "passes_unet_advance_gate": false
+    },
+    {
+      "variant": "probability_moments",
+      "fold_seed": 20261016,
+      "held_out": {
+        "tp": 162015,
+        "fp": 50375,
+        "fn": 53496,
+        "tn": 91484514,
+        "precision": 0.7628184001129996,
+        "recall": 0.7517713712989128,
+        "f1": 0.7572545986104262,
+        "iou": 0.6093400931226165,
+        "accuracy": 0.9988678959437779
+      },
+      "pooled_fitting": {
+        "tp": 665398,
+        "fp": 198793,
+        "fn": 196646,
+        "tn": 365940763,
+        "precision": 0.7699663616029326,
+        "recall": 0.7718840337616177,
+        "f1": 0.7709240051325573,
+        "iou": 0.6272386804004763,
+        "accuracy": 0.9989225142342704
+      },
+      "maximum_fold_fit_minus_held": 0.08416044729979621,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 15,
+        "fn": 0,
+        "tn": 185,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1": 0.9523809523809523,
+        "iou": 0.9090909090909091,
+        "accuracy": 0.9571428571428572
+      },
+      "difference_from_plain_unet": 0.0037235708894305386,
+      "paired_plain_unet_difference_95": [
+        -0.0056235188515321635,
+        0.012740908532664099
+      ],
+      "difference_from_frozen_ae": -0.14610343386631985,
+      "paired_frozen_ae_difference_95": [
+        -0.19438047205101386,
+        -0.10505037110199338
+      ],
+      "selections": [
+        {
+          "family": "probability_moments",
+          "threshold": 0.8,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.2,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            0.8
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.65,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.2,
+          "component_policy": "all",
+          "axis_scale": [
+            1.0,
+            1.2
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.2,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "selected_epochs": [
+        80,
+        80,
+        50,
+        80,
+        70
+      ],
+      "passes_unet_advance_gate": false
+    },
+    {
+      "variant": "ellipse_inner_selected",
+      "fold_seed": 20261016,
+      "held_out": {
+        "tp": 165414,
+        "fp": 56901,
+        "fn": 50097,
+        "tn": 91477988,
+        "precision": 0.7440523581404763,
+        "recall": 0.767543188050726,
+        "f1": 0.7556152444121638,
+        "iou": 0.6072199462578741,
+        "accuracy": 0.9988338143484933
+      },
+      "pooled_fitting": {
+        "tp": 679696,
+        "fp": 228876,
+        "fn": 182348,
+        "tn": 365910680,
+        "precision": 0.7480926112625086,
+        "recall": 0.7884701940968211,
+        "f1": 0.7677508844379584,
+        "iou": 0.6230484361823049,
+        "accuracy": 0.9988795035226005
+      },
+      "maximum_fold_fit_minus_held": 0.0797408899319818,
+      "image_metrics_separate": {
+        "tp": 150,
+        "fp": 13,
+        "fn": 0,
+        "tn": 187,
+        "precision": 0.9202453987730062,
+        "recall": 1.0,
+        "f1": 0.9584664536741214,
+        "iou": 0.9202453987730062,
+        "accuracy": 0.9628571428571429
+      },
+      "difference_from_plain_unet": 0.002084216691168095,
+      "paired_plain_unet_difference_95": [
+        -0.00829386798728703,
+        0.011222704161561469
+      ],
+      "difference_from_frozen_ae": -0.1477427880645823,
+      "paired_frozen_ae_difference_95": [
+        -0.19169694338933208,
+        -0.10764481209218457
+      ],
+      "selections": [
+        {
+          "family": "binary_moments",
+          "threshold": 0.8,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.2,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            0.8
+          ]
+        },
+        {
+          "family": "probability_moments",
+          "threshold": 0.65,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.2,
+          "component_policy": "all",
+          "axis_scale": [
+            1.0,
+            1.2
+          ]
+        },
+        {
+          "family": "binary_moments",
+          "threshold": 0.35,
+          "component_policy": "largest_mass",
+          "axis_scale": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "selected_epochs": [
+        80,
+        80,
+        50,
+        80,
+        70
+      ],
+      "passes_unet_advance_gate": false
+    }
+  ],
+  "fixtures": {
+    "passed": true,
+    "independent_dense_raster_cases": 25,
+    "bounded_counts_equal_full_masks": true,
+    "known_ellipse_moments_recovered": true,
+    "empty_prediction_stays_empty": true,
+    "family_candidate_counts": [
+      70,
+      70
+    ],
+    "primary_candidate_count": 140
+  },
+  "held_predictions_restored": 2800,
+  "fitting_predictions_restored": 11200,
+  "inner_predictions_restored": 2800,
+  "inner_candidate_tables_verified": 1470,
+  "inherited_unet_checkpoint_count": 20,
+  "inherited_unet_checkpoint_sha256": {
+    "full_precision_s42/20261006_fold0_inner.pt": "0acabaaee134624d686cc09f0572fce55471bd3c643fc0bd3e752d502861732c",
+    "full_precision_s42/20261006_fold0_outer.pt": "73622056060329372d31719a3384b438a559b7b53cf9c5a9d3223af440a30f70",
+    "full_precision_s42/20261006_fold1_inner.pt": "b4b49661ee4a945b9cdaf42dfa12b4ea5be9c886eea47934ed5af08f354cf3ff",
+    "full_precision_s42/20261006_fold1_outer.pt": "2e3d3519db555778f8a95d08ba3e488e0720a5f72d037c6ef26764f14f924567",
+    "full_precision_s42/20261006_fold2_inner.pt": "71a0aa5faedf99a488a3b29a153d352ccf563de11fa1c56ade370a67a7265eb8",
+    "full_precision_s42/20261006_fold2_outer.pt": "6e1f16ac55583172208ae154bab044428a6d29256865e53b4f1b8f24a354b55d",
+    "full_precision_s42/20261006_fold3_inner.pt": "f52added5882a8e503b0776e2358e95899e0d919a509a2e26852e379dc7046dd",
+    "full_precision_s42/20261006_fold3_outer.pt": "88160904ef7f16748e4006d8355ec071ab59835720f17c1d410b6ecbf1483781",
+    "full_precision_s42/20261006_fold4_inner.pt": "b700efc28319d1e2c6a821b1a14e0e3a32fa5143433dbd4c39fc914f7c9f781e",
+    "full_precision_s42/20261006_fold4_outer.pt": "6677821c811e9e6db79136d1fe87cb95d5476a4826c46d8f0c1a04b420c1f5c3",
+    "full_precision_s42/20261016_fold0_inner.pt": "e16c83a7d7f035c77c3c5489f634d5360b355c4201d13c4f11ba99fc5b8a1d97",
+    "full_precision_s42/20261016_fold0_outer.pt": "aca0083f75d14659c4eab38c36e1105356483e745e3cca492446c406872cab49",
+    "full_precision_s42/20261016_fold1_inner.pt": "d8364bd14ae1fc06463e0c4c8640eba007c82bab0e9ac2da062bcb7a087c7b6a",
+    "full_precision_s42/20261016_fold1_outer.pt": "479720f6bd445fb388d2bff968c656e735e8075fc8f91b2b1ebe869233e79f24",
+    "full_precision_s42/20261016_fold2_inner.pt": "c9d4f94768b389676b7152eac108a5063f0af3586a566c6e1be6df08d59ecaa1",
+    "full_precision_s42/20261016_fold2_outer.pt": "521c0ca7ead68fbf282cf901346dc58eb4992095cff07482992f34b125e374d7",
+    "full_precision_s42/20261016_fold3_inner.pt": "48e2d7eb34ad5882af443965b24a6fd98ee2a393742efa5f485e835018d00b55",
+    "full_precision_s42/20261016_fold3_outer.pt": "05a67595cc647775fa401253d7f00d9cd23ed347728d41e9f532c6cbff5d8c33",
+    "full_precision_s42/20261016_fold4_inner.pt": "358800d496a9cd3476956433d4c185ef9c86602a4878330bce98f410dfbcb193",
+    "full_precision_s42/20261016_fold4_outer.pt": "3bf09628e5522de5ba04f0daab718e01374ebbcde2cc9f2d3066384873647c18"
+  },
+  "all_60_prior_unet_checkpoint_hashes_unchanged": true,
+  "plain_control_counts_exact": 3500,
+  "independent_dense_selected_masks_verified": 10500,
+  "source_sha256": {
+    "unet_ellipse_v16.py": "51a6a34c4b609ceffdabb5317d66b8e293b97c0dc83fdbd8ceb482afbb77a4fe",
+    "scripts/check_round16.py": "b2233976370970345af24bcf3eb6e7dc826e2c78c53b3c1f5dd2c1c393f1c10a",
+    "scripts/run_round16.py": "f86b677a5dd74f498e5c81db6ef8a881dceda3de5d27db7ec637e656c373c0f6"
+  },
+  "input_protocol_sha256": "91ae9c43315a6feee476b069a05cc3bc8308fd4c69590bbc503252dd2be8cd5a",
+  "evidence_sha256": {
+    "input_protocol.json": "91ae9c43315a6feee476b069a05cc3bc8308fd4c69590bbc503252dd2be8cd5a",
+    "validation_20261006.json": "d179d0002c27e537ca89fd02b73d201a91e180bae9a4675635571f0d49ce3ec6",
+    "validation_20261016.json": "f7c9f82599c03e13dca1a895c1279f49dfd519c5d18c146e9cdbbcc0cef6498f"
+  },
+  "inner_only_geometry_selection_verified": true,
+  "image_grouped_inner_outer_folds_verified": true,
+  "fitting_only_normalization_verified": true,
+  "fixed_ae_checkpoints_unchanged": true,
+  "neural_training_performed": false,
+  "neural_seed_replication_performed": false,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 4,
+  "limitations": "Frozen seed42 U-Net only; epochs were previously selected with plain masks, not with ellipses. 140-candidate primary selection is inner-only, but validation images and experiment design have been historically reused. Two fold seeds share the same images and are not independent datasets or neural initializations. Paired image bootstrap does not account for overlapping training folds or adaptive experiment selection. Weak ellipses are coarse defect annotations, not true crack boundaries. Gap<.10 is a heuristic gate, not proof of no overfitting. No new Test evaluation or formal adoption; independent initialization required before formal adoption."
+}

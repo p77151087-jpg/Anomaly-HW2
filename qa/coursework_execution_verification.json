@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "stage": "executed",
+  "notebook_sha256": "7186c015782c37bfa1e43a99ba23ab5ca183ed7b5be18e9d2813ffaed0f5233e",
+  "notebook_cells": 33,
+  "code_cells": 16,
+  "resource_zip_sha256": "6f6bdc0ed3ee745aceb420adf319b5535592ad2d8153cfc368df1548b5f37c2b",
+  "resource_files": 3,
+  "source_characters": 32704,
+  "test_images_access_blocked_during_qa": true,
+  "old_artifacts_preserved": {
+    "results/optimization_v4/test.json": "f5ce538d9d0e55bdd727e8e777f4fd8ec99670a4a2e30929d41684ede40229ba",
+    "final_submission/AD_HW2_Report_唐懷毅_P77151087.docx": "78f419be0bb3c034092eb840138a2e28b38dcc52742da06258543e6604f2c02e",
+    "results/compact_fullres/best.pt": "8383048659999c967785576bd18f30757e2221c9a6b9c4217e64e20259975214",
+    "results/denoise_seed42/best.pt": "78a5a59337b4ca96493534c15e067dad5154687311fe6e807177aaece8f8e38a",
+    "results/denoise_seed123/best.pt": "9811e0817a4d80f9f0881750acd92f353aee7ce0b4a98854bc91f397a04e98b4",
+    "AD_HW2_唐懷毅_P77151087.zip": "f127ee9d02320b97c22ce25725d03f4f63e3719ca44a817641aaa96797c3cc45"
+  },
+  "source_sha256": "fa102e6fb68cc48468ee4ce1da912e367534fef433be6a6ec835d44c9d8b2030",
+  "accuracy": 0.9998397694463316,
+  "f1": 0.8855013582254417,
+  "training": false,
+  "test_recomputed": false,
+  "model_parameters": {
+    "compact_fullres": 518129,
+    "denoise_seed42": 487009,
+    "denoise_seed123": 487009
+  }
+}

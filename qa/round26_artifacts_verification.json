@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "state": "Completed",
+  "adopt_candidate": false,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 5,
+  "experiment_verification_sha256": "e4eaf9d9143f7f8d67871a78ffa9b9fafa52ecdcafba8db4112aa828442d78b5",
+  "input_protocol_sha256": "7398b3568e3debc354ec53776871988f976e241005f49b8f556762950dcc25d6",
+  "source_sha256": {
+    "scripts/build_round26_supplement.py": "52d679906a84a746349246697fb9b48eaf8b2997455e6f92e1328d645aee7c01",
+    "scripts/make_round26_plots.py": "efffa7d14703b5d080a9d5e3b89ce2852041845fd90e2eae1e9a9a6461da0040",
+    "qa/archive_before_round26.py": "840c90bb353de7600b7c58c18e6d4639d36a6e3fbddef7cfb918289930c56624",
+    "qa/check_round26_notebook.py": "2607b6a8f045190618e27dfcff9df5a1188aaf3e90b045e4cf478b8ae58787e1",
+    "qa/render_round26_pdf.py": "c9dc5a506f87b3a9167bdd473fb1bd6ab6ec6a0bcbc4db830cb808b4736835bc",
+    "qa/build_round26_package.py": "e44212b1a4dc040694564f250952bf22a192b8d666d5ac3154e6489ec982a093",
+    "qa/check_round26_artifacts.py": "ea956eda6ac8815f0f75c73ae913f081d73e7146a1375ff159bc29153ff1bbfd"
+  },
+  "graph_evidence_sha256": "0fc3386c41c8383b8f5f21bd23d05b9840b1d99e068e26d8884ee2d2112b9489",
+  "all_prior_zip_members_preserved": true,
+  "prior_reports_and_notebooks_unchanged": true,
+  "zip_member_count": 1204,
+  "artifact_sha256": {
+    "submission/AD_HW2_Feature_AE_唐懷毅_P77151087.docx": "66beb83384c0acb5d16fbedca280422dc0966fb7c416fb5551f670ccd7e9f01e",
+    "submission/AD_HW2_Feature_AE.ipynb": "1e80889fc80138b25eb0c5f751354a66d255a5aab3fa1640667bdebfdf6b6a82",
+    "AD_HW2_唐懷毅_P77151087.zip": "472dc479d0dbc302335567409ca55541c376958eed2d0ce36eedac3f34fcb4e0"
+  },
+  "notebook_verification_sha256": "871230367dfe5bc0d304859f6987c5d26442158e745bc5ca860839d036b6c19a",
+  "layout_verification_sha256": "0159c13064a1ef89e48bc8bf1d174689b0bce94135714b152dde10764904b0d9"
+}

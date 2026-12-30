@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "state": "Completed",
+  "official_test_evaluation_rounds": 5,
+  "adopt_candidate": false,
+  "frozen_test_sha256": "85210f5f0df3a45c72aa09609447d65edcbdf894c5f71dfcc4e1a2335442eff9",
+  "test_verification_sha256": "99afda8c9a8425efccc5ca899504f42c0bcbd7342b41c057a96298316bbf85a6",
+  "source_sha256": {
+    "qa/archive_round23.py": "7379b42557725bd68b8abc4108417a0061a6f4343ebb8a3b32917ede199bca9f",
+    "scripts/build_cwssim_test_appendix.py": "49f7cdb857e946f65ee40d8e290fe13d498a3f0afaa55fdcc8116f2181f26c40",
+    "qa/render_cwssim_test_pdf.py": "df313d4ee691488fa83b38ec3ed91b6401889dbad6ebcbc1c7ff102674bdbcd2",
+    "qa/check_cwssim_test_notebook.py": "938d4f2ae1231f0aff4af7578e771e413a723d17f943b337f716eac15d509ae4",
+    "qa/build_cwssim_test_package.py": "f8f2e0a196512bd3f5ddf3b96caeef2d0d8f72e67515fca78acfdeebf4ffa53f",
+    "qa/check_cwssim_test_artifacts.py": "dcc2b85e0f94a0fe0dc5285047a5e5fcfd1184a94d6977cf4f9c78c80d60f28e",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219"
+  },
+  "notebook_verification_sha256": "16f887093671e3f3641ca5d9813865407c4381b78dfb758db8babed7554f2041",
+  "prior_validation_proof_preserved": true,
+  "original_report_and_notebook_unchanged": true,
+  "zip_member_count": 1078,
+  "artifact_sha256": {
+    "submission/AD_HW2_CWSSIM_Test_唐懷毅_P77151087.docx": "d98ba8124354c21f496303adce7f4394a661d6c92d98e9b9cd674322e20d884b",
+    "submission/AD_HW2_CWSSIM_Test.ipynb": "5f59d535c4455aa8f2d0a21596b5e921bed41d5c5f2304a90576dfd558c1e162",
+    "AD_HW2_唐懷毅_P77151087.zip": "4112deb1681df06b26bb3f341384ad31ccaaa9025245ae61127efd21e8d27901"
+  },
+  "layout_verification_sha256": "9d03b3da5f663eaf4e94737f49dfbdd8ee9f0bf5c48580308cfd16445ba7d83d",
+  "graph_evidence_sha256": "3a9ff31fdcb331acf0f540aa7b41b59100fb5df5d869438601d4ce2768fa95a5",
+  "limitations": "Fifth benchmark of the same previously exposed official Test, not a fresh independent holdout. Validation pool reused adaptively; pooled inner selection overlaps and is not an unbiased generalization estimate. Previous validation gate failed; no automatic model promotion from this Test."
+}

@@ -1,0 +1,17 @@
+{
+  "selected": "compact_fullres",
+  "criterion": "highest validation pixel F1; no Test images used",
+  "validation_f1": 0.5519647596766254,
+  "completed_experiments": [
+    "compact_fullres",
+    "compact_l1",
+    "compact_lower_lr",
+    "compact_mse",
+    "compact_relu",
+    "compact_shallower",
+    "compact_wider",
+    "sample_baseline",
+    "sample_fullres",
+    "sample_fullres_sigmoid"
+  ]
+}

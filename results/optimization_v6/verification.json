@@ -1,0 +1,264 @@
+{
+  "passed": true,
+  "experiments": [
+    {
+      "name": "CNN Dice",
+      "directory": "roi_v6/cnn_dice",
+      "seed": 20261006,
+      "out_of_fold": {
+        "tp": 188627,
+        "fp": 33053,
+        "fn": 26884,
+        "tn": 91501836,
+        "precision": 0.8508976903644894,
+        "recall": 0.8752546273740087,
+        "f1": 0.8629043141327246,
+        "iou": 0.7588669316554287,
+        "accuracy": 0.9993467385428293
+      },
+      "pooled_fitting": {
+        "tp": 767783,
+        "fp": 108144,
+        "fn": 94261,
+        "tn": 366031412,
+        "precision": 0.8765376566768692,
+        "recall": 0.890654073341964,
+        "f1": 0.8835394836852859,
+        "iou": 0.7913754859882827,
+        "accuracy": 0.9994484901428222
+      },
+      "selected_epochs": [
+        70,
+        210,
+        210,
+        250,
+        280
+      ],
+      "maximum_fold_fit_minus_held": 0.05651219114105732
+    },
+    {
+      "name": "MLP Dice",
+      "directory": "roi_v6/mlp_dice",
+      "seed": 20261006,
+      "out_of_fold": {
+        "tp": 187329,
+        "fp": 33240,
+        "fn": 28182,
+        "tn": 91501649,
+        "precision": 0.8492988588604926,
+        "recall": 0.8692317329509862,
+        "f1": 0.8591496973032471,
+        "iou": 0.7530783795844037,
+        "accuracy": 0.9993305533272879
+      },
+      "pooled_fitting": {
+        "tp": 765901,
+        "fp": 115867,
+        "fn": 96143,
+        "tn": 366023689,
+        "precision": 0.8685969552081727,
+        "recall": 0.8884708901169778,
+        "f1": 0.8784215270912231,
+        "iou": 0.7832011297551618,
+        "accuracy": 0.9994223185947964
+      },
+      "selected_epochs": [
+        140,
+        210,
+        50,
+        90,
+        110
+      ],
+      "maximum_fold_fit_minus_held": 0.06588128935846316
+    },
+    {
+      "name": "CNN parameter-dominant",
+      "directory": "roi_v6/cnn_parameter",
+      "seed": 20261006,
+      "out_of_fold": {
+        "tp": 189078,
+        "fp": 29731,
+        "fn": 26433,
+        "tn": 91505158,
+        "precision": 0.8641235049746583,
+        "recall": 0.8773473279786183,
+        "f1": 0.8706852090624424,
+        "iou": 0.770985394018969,
+        "accuracy": 0.9993878609793527
+      },
+      "pooled_fitting": {
+        "tp": 768434,
+        "fp": 97370,
+        "fn": 93610,
+        "tn": 366042186,
+        "precision": 0.8875380571122332,
+        "recall": 0.891409255212031,
+        "f1": 0.8894694440714692,
+        "iou": 0.8009409910632949,
+        "accuracy": 0.9994796207972936
+      },
+      "selected_epochs": [
+        140,
+        190,
+        250,
+        250,
+        170
+      ],
+      "maximum_fold_fit_minus_held": 0.04739628285997333
+    },
+    {
+      "name": "Bounded residual CNN",
+      "directory": "roi_residual_v6/bounded_cnn",
+      "seed": 20261006,
+      "out_of_fold": {
+        "tp": 192912,
+        "fp": 20615,
+        "fn": 22599,
+        "tn": 91514274,
+        "precision": 0.9034548324099528,
+        "recall": 0.8951376031849883,
+        "f1": 0.899276987120022,
+        "iou": 0.8169875405503841,
+        "accuracy": 0.9995290047781809
+      },
+      "pooled_fitting": {
+        "tp": 791906,
+        "fp": 59230,
+        "fn": 70138,
+        "tn": 366080326,
+        "precision": 0.9304106511767802,
+        "recall": 0.918637563743846,
+        "f1": 0.9244866272078824,
+        "iou": 0.8595770639353765,
+        "accuracy": 0.9996475001743862
+      },
+      "selected_epochs": [
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "Kernel Dice",
+      "directory": "overlap_v6/dice",
+      "seed": 20261006,
+      "out_of_fold": {
+        "tp": 192618,
+        "fp": 20354,
+        "fn": 22893,
+        "tn": 91514535,
+        "precision": 0.9044287511973405,
+        "recall": 0.8937734036777705,
+        "f1": 0.8990695080084857,
+        "iou": 0.8166451147902402,
+        "accuracy": 0.9995286451067243
+      },
+      "pooled_fitting": {
+        "tp": 792062,
+        "fp": 57794,
+        "fn": 69982,
+        "tn": 366081762,
+        "precision": 0.9319955380676256,
+        "recall": 0.9188185289845994,
+        "f1": 0.9253601261755944,
+        "iou": 0.8610885829896134,
+        "accuracy": 0.9996518380301339
+      },
+      "selected_epochs": [
+        20,
+        0,
+        300,
+        0,
+        300
+      ],
+      "maximum_fold_fit_minus_held": 0.06879704955444377
+    },
+    {
+      "name": "Kernel Dice repeat",
+      "directory": "overlap_v6/dice_repeat",
+      "seed": 20261016,
+      "out_of_fold": {
+        "tp": 192646,
+        "fp": 17631,
+        "fn": 22865,
+        "tn": 91517258,
+        "precision": 0.9161534547287625,
+        "recall": 0.8939033274403627,
+        "f1": 0.9048916362133268,
+        "iou": 0.826303282977756,
+        "accuracy": 0.9995586286272321
+      },
+      "pooled_fitting": {
+        "tp": 790811,
+        "fp": 58870,
+        "fn": 71233,
+        "tn": 366080686,
+        "precision": 0.9307151742830545,
+        "recall": 0.9173673269577887,
+        "f1": 0.9239930479487067,
+        "iou": 0.8587240502370471,
+        "accuracy": 0.9996454974583217
+      },
+      "selected_epochs": [
+        120,
+        180,
+        230,
+        70,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.04214420021460896
+    }
+  ],
+  "dice_comparisons": [
+    {
+      "seed": 20261006,
+      "round4_nested_f1": 0.898244171953922,
+      "fixed_baseline_f1": 0.899280457928625,
+      "candidate_f1": 0.8990695080084857,
+      "paired_vs_round4_95": [
+        -0.003272649272058953,
+        0.004546193379682242
+      ],
+      "paired_vs_fixed_95": [
+        -0.0006358479020150742,
+        0.0001838673368369095
+      ]
+    },
+    {
+      "seed": 20261016,
+      "round4_nested_f1": 0.9018051964506093,
+      "fixed_baseline_f1": 0.9050669034180988,
+      "candidate_f1": 0.9048916362133268,
+      "paired_vs_round4_95": [
+        -0.00026852396991265676,
+        0.007467541499717295
+      ],
+      "paired_vs_fixed_95": [
+        -0.0015001988051976307,
+        0.0013208167354617991
+      ]
+    }
+  ],
+  "restored_predictions_verified": 700,
+  "augmentation_min_dice": 0.9882422685623169,
+  "finite_dice_gradients": true,
+  "image_grouped_inner_outer_folds_verified": true,
+  "cross_fitted_teacher_isolation_verified": true,
+  "prediction_label_independence_verified": true,
+  "adopt_candidate": false,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 4,
+  "decision": "Retain round 4. Kernel Dice is slightly below its fixed baseline in both seeds; patch exploration has no material improvement.",
+  "limitations": "Adaptively reused Train validation. Paired image bootstrap excludes cross-fold dependence and repeated method selection uncertainty. No fresh holdout claim.",
+  "source_sha256": {
+    "roi_hw2.py": "6ab15d022c58725df17dd931f32d9b6bc50e92d8a553a4f901c5801be6ecc3d3",
+    "overlap_hw2.py": "cd8e6f99fd8a39830e25f386b00c0715c88cf7975959b468784c669033b82715",
+    "roi_residual_hw2.py": "bb16ba8c4d22db0ec27cba45f4a11ba1cb87f7261c8986b4da47748f12b7428d",
+    "patchkernel_hw2.py": "865a9d20cf3876ded5c8188464f2897b921c58af86bc139f9edfacdc7c3ecb9b",
+    "scripts/check_round6.py": "f421d4c2be88efdff62ea1fe48ca7a6dd099f5a5d8b3f2beb0a569e2fd087b68",
+    "scripts/run_round6.py": "870656ad6b3ae8d5e563c36c08a22b34ebe3c360a2603f6444b3b6a1198b54a5"
+  }
+}

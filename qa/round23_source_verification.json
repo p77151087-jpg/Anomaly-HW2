@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "state": "Completed",
+  "source_sha256": {
+    "cwssim_v23.py": "9a1242daf7354c3c39227352b346cba8c37a8511c1b954ac6f22d8d3ae5af5fa",
+    "scripts/check_round23.py": "f7c98292063403bf0f7c8ae5c03ab649f29604db674cbe28fa537dd1580cd361",
+    "scripts/run_round23.py": "dbf7fac4addda6fd10bb3ad0d4a2b54efd89c1c0591d05cd06ebcd136d6e9472",
+    "qa/preflight_cwssim23.py": "f0a947241eb7dc4ec2bdf1cb6dabdea513b042e41d5b09b68be16a72e045023a",
+    "scripts/diagnose_round23.py": "566de6b66fed94baac210a5bf5016fdb593f6cd97c60b1b9d1c2f3f6edf60c04",
+    "scripts/build_report.py": "bf3b4e80c495efc9848922bee11a57ef890761556bd1c4815cabae7575d12848",
+    "scripts/build_report_round23.py": "2054a879c1f1f6c5980b83c7d7da615ed542e5b3ad0452e14ae81894e2e11f91",
+    "scripts/make_round23_plots.py": "c9f9ce8ea1614812b49d6142164b78cbacf05eae132d29cf5bec095b71e38bb4",
+    "scripts/build_package.py": "3f54ce49022cc55645e23a68529a61fbe9ede4668c1a61944a765f68930c7a6c",
+    "qa/verify_submission.py": "b932260770dfe0ebafb9407b312be20d0a280aeade5616c11d84b7c4bf26e5f5",
+    "qa/archive_round22.py": "c24161ef5f71f291864af1fd50f3f91a9d38d488da0c67f9537b4388771e49a9",
+    "qa/prepare_artifact_helpers23.py": "9dcc81f408f3614893a38c7493122adc7cf62f32b3ad1319c95bef4491997e3e",
+    "qa/finalize_round23_artifacts.py": "426cb24fd1fdbdabb0e3fc2df48fb265d854341dfbd80a183e2f6e2858dc5434",
+    "qa/check_notebook_round23.py": "b99db3b808374260318c5f5787f271b91dbddf6d62aca6510bf847cf83e045a0",
+    "qa/render_report23_pdf.py": "fa08074733a6e6290fe1130c48842d3619e6112e3f8dc081bafc72af56506fba",
+    "qa/check_report_v23.py": "dd138f1b107660ad8c25f66eae9839e80607caf68ee740fc6507c3908e2a5d88",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219",
+    "qa/repair_cwssim_single_class23.py": "75366c422c69222618ac055649b53e0b00fd54b7d980285d4030fb6a27871104",
+    "qa/complete_round23_artifacts.py": "fe2da688d81e3046b6e02f75a2636ad798970ff363a93fcbc09c2c8ae97c93a9"
+  },
+  "final_layout_sha256": "0e8ce41bca622cd2d29a4cfb1ba82ac6ad72e6010a6572dbf37a6023d36adbe4",
+  "input_protocol_sha256": "ad0953e13bf1bd10e78b12e2f843871a5830377aec79f8d1e5bcffc8b83d4d35",
+  "experiment_verification_sha256": "e917741813ed6ab45fec718c456acb988d9ad61ee32a9c3a9e3130e6738df460",
+  "pre_metric_repair_manifest_sha256": "38047e11522867ce2ce4e8b6f319f2bb5c8207d50255255c1a6a76853f8548d7",
+  "graph_evidence": {
+    "project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+    "tier": 2,
+    "generation": "2026-10-04T14:11:24Z",
+    "limitation": "Two-node graph reports relied paths freshness=not_tracked. Direct source and runtime verification used; no exhaustive graph claims."
+  },
+  "prior_artifacts_preserved": {
+    "submission/AD_HW2_Report_唐懷毅_P77151087.docx": "334bd86a738642cd48d4909202e44b93e5a8cf5f799f6d781eeb3df819228ac2",
+    "submission/AD_HW2.ipynb": "f44999e025ad06340dff86a32f36bfd12436183eab72471fd6776d09d2a0afec",
+    "AD_HW2_唐懷毅_P77151087.zip": "f20d3233ab3e2dbe5503cc3ecc3a4ff7ee519753141595d7e93b1dd9e2077b1f",
+    "qa/final_verification.json": "eb731c948a3f3823ebf3183d67499c2dd3f12e21df0c72d948dc9e74fce40c71",
+    "qa/round22_source_verification.json": "65e389cb69c548d43b07c8926ff556e2eabbc125f25f93403ebdb5a3e48677be",
+    "scripts/build_report.py": "6fdb60133da98a62f9ca70c2fd1307a51a383a30db82223a05901d3f4f6219f9",
+    "scripts/build_package.py": "5ee6612d68058b553a38030190806c7e645fe24ff38df600c0cf1d5686ee8cc1",
+    "qa/verify_submission.py": "26b8664e3dba3c627182aa27b4432cf9906a139617ef0b976a1830e7612be8fd"
+  },
+  "completed_at": "2026-10-13T06:40:28.155185+00:00",
+  "final_submission_audit_exit_code": 0,
+  "final_verification_sha256": "a6f1d6c1d4fe04b5b0c1b3f1f17dc5116a3c40af96bd9dec63dc11b6db5fb827",
+  "artifact_sha256": {
+    "submission/AD_HW2_Report_唐懷毅_P77151087.docx": "fac6463cbd581ef6fcdd05a40dad3e220f4595456ecb80edfb415c1e5bdc07c0",
+    "submission/AD_HW2.ipynb": "96df44c046dea86ac8b17854d5bb44717d74518413c818524dfe312a09c0aec8",
+    "AD_HW2_唐懷毅_P77151087.zip": "a8588759314290aacfaff9bbe29ae304668a11f800a21f66c7bc3cea724d7b14"
+  }
+}

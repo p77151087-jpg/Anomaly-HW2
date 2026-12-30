@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "official_test_loaded": true,
+  "official_test_evaluation_rounds": 5,
+  "adopt_candidate": false,
+  "freeze_sha256": "85210f5f0df3a45c72aa09609447d65edcbdf894c5f71dfcc4e1a2335442eff9",
+  "source_sha256": {
+    "cwssim_test.py": "ba3723a828e132086433099bdd52a0743ef2198e7ba59007064b20bdf6f2fe93",
+    "scripts/check_cwssim_test.py": "f84f7afc9b209d2066237b0e6f8cac20021f060603d34960474b9c6e34c9f6a3",
+    "scripts/run_cwssim_test.py": "399660e229a07b093d53edce5816f10c43c70206a3f5dcbcf673fd354dcb0912"
+  },
+  "test_sha256": "9b9cf08f9e89b6cee42f626aec6f1c2f79d7857e5734b68621a8fb1d88955ac5",
+  "per_image_sha256": "258d1228f4ccb8113d990af03c9e9fe4fd3b9fbe3f3ad78aa5f45787db897d27",
+  "independent_dense_masks_verified": 2300,
+  "score_images_bit_exactly_recomputed": 5,
+  "train_only_selection_and_refit_verified": true,
+  "inference_label_independence_verified": true,
+  "baseline_exactly_preserved": true,
+  "test_used_for_selection": false,
+  "limitations": "Fifth benchmark of the same previously exposed official Test, not a fresh independent holdout. Validation pool reused adaptively; pooled inner selection overlaps and is not an unbiased generalization estimate. Previous validation gate failed; no automatic model promotion from this Test."
+}

@@ -1,0 +1,39 @@
+{
+  "tier": "Tier 2 source/runtime fallback",
+  "graph_project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+  "current_generation_verified": false,
+  "graph_tool_limitation": "index_status, search_graph and check_index_coverage returned Transport closed",
+  "source_sha256": {
+    "draem_v19.py": "fd39a267effc9f3bd1960cdfa6d75e5c59d3188fd7dd01e8341f3103ab37af57",
+    "scripts/check_round19.py": "a7962ecab1779c25e89a9f441ba6110425dd307ecf11ae345b5970a05d7e0b6c",
+    "scripts/run_round19.py": "3ea22c55e3b84494c344461a509cae94eae3ddb7be2bda0b26f2b815d8669e18",
+    "qa/preflight_draem19.py": "b9be8704e1d75fc037d1cdebdc4e1cba62e424e3c91abb693dde9ae7f2420745",
+    "scripts/build_report.py": "bb02db54720e140741b00106ed6da40f2321e90e679c9e065a703949026b57ae",
+    "scripts/build_report_round19.py": "6b2af3abdeadbd0a9c4c59aae23af24eb516d0c063a0ef0013a87fcc283e292a",
+    "scripts/make_round19_report_plots.py": "5761ac1cfb2886372047d8835340b44a286ed7ec37af531c4672e7baccbb0b31",
+    "scripts/build_package.py": "2abf98fb9b50be062ee307d1edb4f2fe1bc55a89a44e91cdf0e2bdadd0803597",
+    "qa/archive_round18.py": "a34f7d4c6ad88ec8ebe7ccac59e6b42f16d2c2aff091d76db90c00930ded75e4",
+    "qa/verify_submission.py": "935781cebfc84b50163d26d7e8b0ee8e0ad10e04f9743dc2edb9f1d8004a0dbb",
+    "qa/render_report19_pdf.py": "3c03a230ca31088638b593a5b66f79fe3cc34e008049cc62a0cd35e0df19188b",
+    "qa/check_report_v19.py": "297aafa42b0afc7ae22f7c14a2e929321cf7d3abb28c8f5501fbe60d536cf49c",
+    "qa/finalize_round19_artifacts.py": "382b99d047faeddcb2130328cd714fc98355dfde975474eb8f6933610ebba5fb",
+    "qa/check_notebook_line_endings.py": "f2d43b1c827d384afc556ed74f1d20a14ccfeca9d2a3f25696607ad3cb273d3a",
+    "qa/status_round19.py": "28626afbba6b5d91c4ca60465d90d09f21505d8921b3b410a3be8cbcc62a3697",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219"
+  },
+  "exact_operated_sources_ast_passed": true,
+  "locked_training_sources_unchanged": true,
+  "artifact_sources_state": "Completed; independent ML audit, 50-page visual QA and final submission verification passed",
+  "independent_verification_sha256": "2d9cf5672b5d748909db6b563a61902bbe78952e8cd8250e6f3597ee69273ea5",
+  "notebook_line_endings_qa_sha256": "9c9d3cb7ce1c087f135969f49e558e084cc90c26a385a6271e27cc8df2f07f20",
+  "final_layout_sha256": "1ceb714231437b982740d5d68999f8ad7e06c01687f2d02ad9f558ec2308e6b1",
+  "final_artifact_source_ast_passed": true,
+  "final_submission_verification_sha256": "999285eaf89ba1afbd3d4eeacf81d29c5d7caca31b9006b8fd3fd93018d8bf97",
+  "final_artifacts_sha256": {
+    "AD_HW2_唐懷毅_P77151087.zip": "41a920a91bd5aa3cb83f7f12e51f625ea524fd39faa1ba8c30c81647a14037eb",
+    "submission/AD_HW2.ipynb": "e68613d0dd4c7895eacec8c144adc7e9807855445a763cb994fd2c004e27d9a6",
+    "submission/AD_HW2_Report_唐懷毅_P77151087.docx": "e263c1d9d045e301caadca9183e6bba1dcd7c58aa6e195aa40ef68c6e9e6d9b4"
+  },
+  "completed_at": "2026-10-12T15:47:26.632032+00:00",
+  "owned_word_export_permission": "Default sandbox COM activation denied; auto-reviewed escalation succeeded for read-only hidden export; no auto-review rejection"
+}

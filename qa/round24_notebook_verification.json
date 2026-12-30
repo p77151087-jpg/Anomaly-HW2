@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "code_cells_executed": 3,
+  "neural_training": false,
+  "official_test_loaded": false,
+  "notebook_sha256": "8b3caeeb62450e5c15e849e8b52eed5b267aa9a23634b4e3351785901ef038d9",
+  "source_sha256": "c06fd0aa80adc8b441a0e79dfa7e261b6c3814755dd433f021a5565d02f4daed",
+  "experiment_verification_sha256": "399b5c160e3ffaf88a150cbbc21c2fea191b87a3e1ff0d4b6e517139e49a23a9"
+}

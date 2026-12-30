@@ -1,0 +1,8 @@
+{
+  "form": "ratio_kernel",
+  "alpha": 0.001,
+  "axis_only": true,
+  "gamma_factor": 0.25,
+  "pose_correction": true,
+  "filter": true
+}

@@ -1,0 +1,334 @@
+{
+  "passed": true,
+  "experiments": [
+    {
+      "name": "width96",
+      "config": {
+        "size": 96,
+        "mode": "width",
+        "epochs": 250,
+        "patience": 80,
+        "learning_rate": 0.001,
+        "dropout": 0.15,
+        "weight_decay": 0.003,
+        "penalty": 0.05,
+        "batch_size": 32
+      },
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192468,
+        "fp": 20101,
+        "fn": 23043,
+        "tn": 91514788,
+        "precision": 0.9054377637378922,
+        "recall": 0.8930773835210267,
+        "f1": 0.8992150999813119,
+        "iou": 0.8168853878410268,
+        "accuracy": 0.9995297677176339
+      },
+      "fitting": {
+        "tp": 791130,
+        "fp": 58553,
+        "fn": 70914,
+        "tn": 366081003,
+        "precision": 0.9310884176804761,
+        "recall": 0.9177373776744574,
+        "f1": 0.9243646913322042,
+        "iou": 0.8593662590688433,
+        "accuracy": 0.9996472304207938
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": -6.535794731310496e-05,
+      "paired_bootstrap_95": [
+        -0.0014783762051887362,
+        0.001293641569272301
+      ],
+      "selected_epochs": [
+        0,
+        50,
+        0,
+        10,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "width192",
+      "config": {
+        "size": 192,
+        "mode": "width",
+        "epochs": 250,
+        "patience": 80,
+        "learning_rate": 0.001,
+        "dropout": 0.15,
+        "weight_decay": 0.003,
+        "penalty": 0.05,
+        "batch_size": 32
+      },
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192326,
+        "fp": 19600,
+        "fn": 23185,
+        "tn": 91515289,
+        "precision": 0.9075148872719723,
+        "recall": 0.8924184844393094,
+        "f1": 0.8999033775737711,
+        "iou": 0.8180221257193411,
+        "accuracy": 0.999533680507115
+      },
+      "fitting": {
+        "tp": 790301,
+        "fp": 57804,
+        "fn": 71743,
+        "tn": 366081752,
+        "precision": 0.9318433448688547,
+        "recall": 0.9167757098245565,
+        "f1": 0.9242481210701524,
+        "iou": 0.8591647750497908,
+        "accuracy": 0.999647012438093
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": 0.0006229196451461583,
+      "paired_bootstrap_95": [
+        -0.001130242202535256,
+        0.002545488903271106
+      ],
+      "selected_epochs": [
+        0,
+        50,
+        90,
+        10,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.06209006080453494
+    },
+    {
+      "name": "width256",
+      "config": {
+        "size": 256,
+        "mode": "width",
+        "epochs": 250,
+        "patience": 80,
+        "learning_rate": 0.001,
+        "dropout": 0.15,
+        "weight_decay": 0.003,
+        "penalty": 0.05,
+        "batch_size": 32
+      },
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192433,
+        "fp": 20242,
+        "fn": 23078,
+        "tn": 91514647,
+        "precision": 0.9048219113671094,
+        "recall": 0.8929149788177866,
+        "f1": 0.8988290135595278,
+        "iou": 0.8162483616327257,
+        "accuracy": 0.9995278494698661
+      },
+      "fitting": {
+        "tp": 791416,
+        "fp": 58409,
+        "fn": 70628,
+        "tn": 366081147,
+        "precision": 0.931269378989792,
+        "recall": 0.9180691472825053,
+        "f1": 0.9246221527465011,
+        "iou": 0.8598114189426294,
+        "accuracy": 0.9996484020778111
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": -0.0004514443690971648,
+      "paired_bootstrap_95": [
+        -0.0015415548320541594,
+        0.0007057772278028892
+      ],
+      "selected_epochs": [
+        10,
+        90,
+        0,
+        0,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "width_angle256",
+      "config": {
+        "size": 256,
+        "mode": "width_angle",
+        "epochs": 250,
+        "patience": 80,
+        "learning_rate": 0.001,
+        "dropout": 0.15,
+        "weight_decay": 0.003,
+        "penalty": 0.05,
+        "batch_size": 32
+      },
+      "seed": 20261006,
+      "held_out": {
+        "tp": 192279,
+        "fp": 19962,
+        "fn": 23232,
+        "tn": 91514927,
+        "precision": 0.9059465419028369,
+        "recall": 0.8922003981235297,
+        "f1": 0.8990209280143635,
+        "iou": 0.8165649564918271,
+        "accuracy": 0.9995292227608817
+      },
+      "fitting": {
+        "tp": 790600,
+        "fp": 57620,
+        "fn": 71444,
+        "tn": 366081936,
+        "precision": 0.9320695102685624,
+        "recall": 0.9171225598693338,
+        "f1": 0.9245356272481909,
+        "iou": 0.8596617895231302,
+        "accuracy": 0.9996483285086496
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": -0.0002595299142614804,
+      "paired_bootstrap_95": [
+        -0.0016284583632066862,
+        0.0012217791454210627
+      ],
+      "selected_epochs": [
+        10,
+        90,
+        0,
+        10,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.06680766628067092
+    },
+    {
+      "name": "no_augmentation",
+      "config": {
+        "mode": "cnn",
+        "loss": "dice",
+        "epochs": 300,
+        "learning_rate": 0.001,
+        "weight_decay": 0.003,
+        "batch_size": 32,
+        "dropout": 0.15,
+        "augmentation": false
+      },
+      "seed": 20261006,
+      "held_out": {
+        "tp": 179826,
+        "fp": 37871,
+        "fn": 35685,
+        "tn": 91497018,
+        "precision": 0.8260380253287827,
+        "recall": 0.8344168047106644,
+        "f1": 0.8302062750457055,
+        "iou": 0.7097031359765098,
+        "accuracy": 0.9991983032226562
+      },
+      "fitting": {
+        "tp": 782933,
+        "fp": 96806,
+        "fn": 79111,
+        "tn": 366042750,
+        "precision": 0.889960545116222,
+        "recall": 0.9082285822997433,
+        "f1": 0.8990017700253131,
+        "iou": 0.8165333472388799,
+        "accuracy": 0.9995206642150879
+      },
+      "baseline_f1": 0.899280457928625,
+      "difference": -0.06907418288291944,
+      "paired_bootstrap_95": [
+        -0.1095436879576244,
+        -0.03499250395067508
+      ],
+      "selected_epochs": [
+        80,
+        120,
+        60,
+        100,
+        40
+      ],
+      "maximum_fold_fit_minus_held": 0.1596505275721607
+    },
+    {
+      "name": "width192_repeat",
+      "config": {
+        "size": 192,
+        "mode": "width",
+        "epochs": 250,
+        "patience": 80,
+        "learning_rate": 0.001,
+        "dropout": 0.15,
+        "weight_decay": 0.003,
+        "penalty": 0.05,
+        "batch_size": 32
+      },
+      "seed": 20261016,
+      "held_out": {
+        "tp": 192642,
+        "fp": 18059,
+        "fn": 22869,
+        "tn": 91516830,
+        "precision": 0.9142908671529798,
+        "recall": 0.8938847669028495,
+        "f1": 0.9039726708774037,
+        "iou": 0.8247720169542322,
+        "accuracy": 0.9995539202008928
+      },
+      "fitting": {
+        "tp": 790986,
+        "fp": 60586,
+        "fn": 71058,
+        "tn": 366078970,
+        "precision": 0.9288539313176103,
+        "recall": 0.917570332836839,
+        "f1": 0.9231776547371173,
+        "iou": 0.857316584112808,
+        "accuracy": 0.9996412985665457
+      },
+      "baseline_f1": 0.9050669034180988,
+      "difference": -0.0010942325406950726,
+      "paired_bootstrap_95": [
+        -0.004145879851098697,
+        0.00214600448932521
+      ],
+      "selected_epochs": [
+        0,
+        50,
+        10,
+        130,
+        0
+      ],
+      "maximum_fold_fit_minus_held": 0.04397565549652027,
+      "supports_adoption": false
+    }
+  ],
+  "augmentation_ablation": {
+    "with_augmentation_f1": 0.8629043141327246,
+    "without_augmentation_f1": 0.8302062750457055,
+    "paired_difference_95": [
+      -0.06758556630152554,
+      -0.005853622561638667
+    ]
+  },
+  "restored_predictions_verified": 2100,
+  "zero_correction_preserves_teacher": true,
+  "image_grouped_inner_outer_folds_verified": true,
+  "cross_fitted_teacher_isolation_verified": true,
+  "adopt_candidate": false,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 4,
+  "source_sha256": {
+    "diagnose_v7.py": "580d8900286be9d0fb755ed4863404dd0f0fe395794acccf8391918ee147575f",
+    "refine_v7.py": "8434f7c70f3809dd13f1d5004f06c6d8fba3bd797d7da777cd4677d9dfe1164d",
+    "augmentation_v7.py": "07b2d9f2dee16501b579aec00b91d878b49e0357777fbd1b972df3f2b14aa6b9",
+    "scripts/check_round7.py": "fecfbc4c9662b0af0202895a410733879a2c9d1cf8bb9f918494a326db30de5c",
+    "scripts/run_round7.py": "bf6e7c272b146038ebbe177260d9d21e44f05a44ab634da846fb8a0a515d086a"
+  },
+  "limitations": "Repeated method development on the same validation images. Paired image bootstrap excludes fold dependence and adaptive selection uncertainty. Memorization and mask roundtrip are answer-assisted diagnostics."
+}

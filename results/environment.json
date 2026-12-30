@@ -1,0 +1,8 @@
+{
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "numpy": "2.4.6",
+  "seed": 42
+}

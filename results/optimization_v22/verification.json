@@ -1,0 +1,863 @@
+{
+  "passed": true,
+  "adopt_candidate": false,
+  "experiments": [
+    {
+      "family": "primary",
+      "fold_seed": 20261006,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 193088,
+        "fp": 22626,
+        "fn": 22423,
+        "tn": 91512263,
+        "precision": 0.895111119352476,
+        "recall": 0.8959542668355676,
+        "f1": 0.8955324946373703,
+        "iou": 0.8108273808773941,
+        "accuracy": 0.9995090048653739
+      },
+      "baseline": {
+        "tp": 192726,
+        "fp": 22425,
+        "fn": 22785,
+        "tn": 91512464,
+        "precision": 0.895770877197875,
+        "recall": 0.894274538190626,
+        "f1": 0.8950220822826254,
+        "iou": 0.8099909219285858,
+        "accuracy": 0.9995072501046317
+      },
+      "difference": 0.0005104123547449158,
+      "paired_95": [
+        -0.0020430703697877973,
+        0.0032175020318949777
+      ],
+      "maximum_fitting_minus_held": 0.08011537904395583,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        },
+        {
+          "kind": "ridge",
+          "alpha": 100.0,
+          "strength": 0.5
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 20,
+          "l2_regularization": 10.0,
+          "max_iter": 80,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        }
+      ]
+    },
+    {
+      "family": "linear",
+      "fold_seed": 20261006,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 192651,
+        "fp": 21796,
+        "fn": 22860,
+        "tn": 91513093,
+        "precision": 0.8983618329937001,
+        "recall": 0.8939265281122541,
+        "f1": 0.8961386926164882,
+        "iou": 0.8118218173083811,
+        "accuracy": 0.9995132882254464
+      },
+      "baseline": {
+        "tp": 192726,
+        "fp": 22425,
+        "fn": 22785,
+        "tn": 91512464,
+        "precision": 0.895770877197875,
+        "recall": 0.894274538190626,
+        "f1": 0.8950220822826254,
+        "iou": 0.8099909219285858,
+        "accuracy": 0.9995072501046317
+      },
+      "difference": 0.0011166103338627886,
+      "paired_95": [
+        -0.0008616041642087152,
+        0.003585455377981572
+      ],
+      "maximum_fitting_minus_held": 0.07999849421355487,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "ridge",
+          "alpha": 100.0,
+          "strength": 0.5
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        }
+      ]
+    },
+    {
+      "family": "boost",
+      "fold_seed": 20261006,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 193163,
+        "fp": 23255,
+        "fn": 22348,
+        "tn": 91511634,
+        "precision": 0.8925459065327284,
+        "recall": 0.8963022769139394,
+        "f1": 0.8944201477557654,
+        "iou": 0.8090054697905061,
+        "accuracy": 0.9995029667445592
+      },
+      "baseline": {
+        "tp": 192726,
+        "fp": 22425,
+        "fn": 22785,
+        "tn": 91512464,
+        "precision": 0.895770877197875,
+        "recall": 0.894274538190626,
+        "f1": 0.8950220822826254,
+        "iou": 0.8099909219285858,
+        "accuracy": 0.9995072501046317
+      },
+      "difference": -0.0006019345268599707,
+      "paired_95": [
+        -0.0020868851942239227,
+        0.0006923470581946967
+      ],
+      "maximum_fitting_minus_held": 0.08011537904395583,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 20,
+          "l2_regularization": 10.0,
+          "max_iter": 80,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        }
+      ]
+    },
+    {
+      "family": "primary",
+      "fold_seed": 20261016,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 190428,
+        "fp": 17387,
+        "fn": 25083,
+        "tn": 91517502,
+        "precision": 0.9163342395880952,
+        "recall": 0.8836115093893119,
+        "f1": 0.8996754274483495,
+        "iou": 0.81764549287671,
+        "accuracy": 0.999537113734654
+      },
+      "baseline": {
+        "tp": 191955,
+        "fp": 17515,
+        "fn": 23556,
+        "tn": 91517374,
+        "precision": 0.9163842077624481,
+        "recall": 0.8906969945849632,
+        "f1": 0.9033580324767461,
+        "iou": 0.8237492811960897,
+        "accuracy": 0.9995523616245815
+      },
+      "difference": -0.0036826050283965683,
+      "paired_95": [
+        -0.007466211513395415,
+        -0.0003184857080067462
+      ],
+      "maximum_fitting_minus_held": 0.04452241133788215,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "kind": "ridge",
+          "alpha": 100.0,
+          "strength": 0.5
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 1.0
+        }
+      ]
+    },
+    {
+      "family": "linear",
+      "fold_seed": 20261016,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 191023,
+        "fp": 17462,
+        "fn": 24488,
+        "tn": 91517427,
+        "precision": 0.9162433748231288,
+        "recall": 0.8863723893443954,
+        "f1": 0.9010603873621449,
+        "iou": 0.8199362157846617,
+        "accuracy": 0.9995427812848773
+      },
+      "baseline": {
+        "tp": 191955,
+        "fp": 17515,
+        "fn": 23556,
+        "tn": 91517374,
+        "precision": 0.9163842077624481,
+        "recall": 0.8906969945849632,
+        "f1": 0.9033580324767461,
+        "iou": 0.8237492811960897,
+        "accuracy": 0.9995523616245815
+      },
+      "difference": -0.0022976451146011767,
+      "paired_95": [
+        -0.005576905598070425,
+        -0.00014150388955996317
+      ],
+      "maximum_fitting_minus_held": 0.048162142298453836,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "kind": "ridge",
+          "alpha": 100.0,
+          "strength": 0.5
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        }
+      ]
+    },
+    {
+      "family": "boost",
+      "fold_seed": 20261016,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 191462,
+        "fp": 17776,
+        "fn": 24049,
+        "tn": 91517113,
+        "precision": 0.9150441124461139,
+        "recall": 0.8884094083364654,
+        "f1": 0.9015300801179049,
+        "iou": 0.8207143990020875,
+        "accuracy": 0.9995441436767578
+      },
+      "baseline": {
+        "tp": 191955,
+        "fp": 17515,
+        "fn": 23556,
+        "tn": 91517374,
+        "precision": 0.9163842077624481,
+        "recall": 0.8906969945849632,
+        "f1": 0.9033580324767461,
+        "iou": 0.8237492811960897,
+        "accuracy": 0.9995523616245815
+      },
+      "difference": -0.001827952358841145,
+      "paired_95": [
+        -0.004749696643024265,
+        0.0010895951811353821
+      ],
+      "maximum_fitting_minus_held": 0.04452241133788215,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 20,
+          "l2_regularization": 10.0,
+          "max_iter": 80,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        },
+        {
+          "kind": "identity",
+          "strength": 0.0
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 0.5
+        },
+        {
+          "kind": "boost",
+          "max_depth": 2,
+          "min_samples_leaf": 30,
+          "l2_regularization": 30.0,
+          "max_iter": 40,
+          "learning_rate": 0.05,
+          "strength": 1.0
+        }
+      ]
+    }
+  ],
+  "unique_validation_images": 350,
+  "held_image_predictions_verified": 2100,
+  "inner_candidate_image_predictions_verified": 4900,
+  "checkpoints_sha256": {
+    "teacher2120/20261006_fold0_primary.joblib": "6043a5cd4029cc112625d9dc8afc850dfb07990764dc3c436cb3b323f8446da8",
+    "teacher2120/20261006_fold0_linear.joblib": "6043a5cd4029cc112625d9dc8afc850dfb07990764dc3c436cb3b323f8446da8",
+    "teacher2120/20261006_fold0_boost.joblib": "6043a5cd4029cc112625d9dc8afc850dfb07990764dc3c436cb3b323f8446da8",
+    "teacher2120/20261006_fold1_primary.joblib": "c1da14d1ffb27c95962fa90e549ef25f827ce59b93a5c8a3fd6f2b7538aebfc7",
+    "teacher2120/20261006_fold1_linear.joblib": "c1da14d1ffb27c95962fa90e549ef25f827ce59b93a5c8a3fd6f2b7538aebfc7",
+    "teacher2120/20261006_fold1_boost.joblib": "c1da14d1ffb27c95962fa90e549ef25f827ce59b93a5c8a3fd6f2b7538aebfc7",
+    "teacher2120/20261006_fold2_primary.joblib": "b0ca20737f8b89ae24b8fd421ba0a93e1b3f6a39ba64a02c408ccbf2c21adb93",
+    "teacher2120/20261006_fold2_linear.joblib": "1a8955cc1212983a72bc15989178a06a60fb30331a764769592457c346c89099",
+    "teacher2120/20261006_fold2_boost.joblib": "b0ca20737f8b89ae24b8fd421ba0a93e1b3f6a39ba64a02c408ccbf2c21adb93",
+    "teacher2120/20261006_fold3_primary.joblib": "44a9d4a52d15c0ec9ee361e260622c8607cb033ea4dd4e7f85820a07db4854ab",
+    "teacher2120/20261006_fold3_linear.joblib": "44a9d4a52d15c0ec9ee361e260622c8607cb033ea4dd4e7f85820a07db4854ab",
+    "teacher2120/20261006_fold3_boost.joblib": "ef77925835c35623a9c9acaaac15b39f5e07d1ab0a981004f88cec5e9376eb2c",
+    "teacher2120/20261006_fold4_primary.joblib": "b5bd53d6e067edeef9d7772fbbe6aeae288e25d1c661e6aa1d91f3d93ad1b532",
+    "teacher2120/20261006_fold4_linear.joblib": "69542e933fcb202b8b5cf5a5953a4a5af2776cf17cd489f05dc9b78f8b450919",
+    "teacher2120/20261006_fold4_boost.joblib": "b5bd53d6e067edeef9d7772fbbe6aeae288e25d1c661e6aa1d91f3d93ad1b532",
+    "teacher2120/20261016_fold0_primary.joblib": "a82057af9841354c0379e5238639cb3527083027c7e65ff0f3280236484f278e",
+    "teacher2120/20261016_fold0_linear.joblib": "a82057af9841354c0379e5238639cb3527083027c7e65ff0f3280236484f278e",
+    "teacher2120/20261016_fold0_boost.joblib": "d02db1ea9f52e847f20879caa78226ae0d851467ffed604a8f3bd9000eb49bfe",
+    "teacher2120/20261016_fold1_primary.joblib": "e061aa67d32388c0fd2cf1f4911e0ce367bdd48be2d2d4db6eb068e3d7f0f44f",
+    "teacher2120/20261016_fold1_linear.joblib": "e061aa67d32388c0fd2cf1f4911e0ce367bdd48be2d2d4db6eb068e3d7f0f44f",
+    "teacher2120/20261016_fold1_boost.joblib": "e061aa67d32388c0fd2cf1f4911e0ce367bdd48be2d2d4db6eb068e3d7f0f44f",
+    "teacher2120/20261016_fold2_primary.joblib": "d74414da2295c9b9a322b20ddb9609cddc1ab3129c1eaafead0eb6fb2724e24b",
+    "teacher2120/20261016_fold2_linear.joblib": "c6d50bda0909c88d35acfa61064cbced6b260eb0678be65df7777199ed101b30",
+    "teacher2120/20261016_fold2_boost.joblib": "d74414da2295c9b9a322b20ddb9609cddc1ab3129c1eaafead0eb6fb2724e24b",
+    "teacher2120/20261016_fold3_primary.joblib": "db7a905f7fef594cde975a2b5ca67467f3d118b49f6aad41ecec0bf850269871",
+    "teacher2120/20261016_fold3_linear.joblib": "1b64ae242fed38b03b740249e385666e8f3d4c6e5d8aeb842297031f8835b5e0",
+    "teacher2120/20261016_fold3_boost.joblib": "db7a905f7fef594cde975a2b5ca67467f3d118b49f6aad41ecec0bf850269871",
+    "teacher2120/20261016_fold4_primary.joblib": "1d44d904c6701274dfcbccdb709de6b2ddbd2169a8355a00ebbe427da8b8826d",
+    "teacher2120/20261016_fold4_linear.joblib": "ca3b1e9f3148e8f96e9b7ca94fa7e7ca86bf73e51dde9600086af108943ce1ae",
+    "teacher2120/20261016_fold4_boost.joblib": "1d44d904c6701274dfcbccdb709de6b2ddbd2169a8355a00ebbe427da8b8826d"
+  },
+  "independent_dense_masks": true,
+  "inference_label_independence_verified": true,
+  "crossfit_training_rows_recomputed": true,
+  "selection_recomputed": true,
+  "baseline_exactly_matches_frozen_reference": true,
+  "repeat_gate": {
+    "repeat_teacher_partition": false,
+    "rows": [
+      {
+        "family": "primary",
+        "fold_seed": 20261006,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 193088,
+          "fp": 22626,
+          "fn": 22423,
+          "tn": 91512263,
+          "precision": 0.895111119352476,
+          "recall": 0.8959542668355676,
+          "f1": 0.8955324946373703,
+          "iou": 0.8108273808773941,
+          "accuracy": 0.9995090048653739
+        },
+        "baseline": {
+          "tp": 192726,
+          "fp": 22425,
+          "fn": 22785,
+          "tn": 91512464,
+          "precision": 0.895770877197875,
+          "recall": 0.894274538190626,
+          "f1": 0.8950220822826254,
+          "iou": 0.8099909219285858,
+          "accuracy": 0.9995072501046317
+        },
+        "difference": 0.0005104123547449158,
+        "paired_95": [
+          -0.0020430703697877973,
+          0.0032175020318949777
+        ],
+        "maximum_fitting_minus_held": 0.08011537904395583,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          },
+          {
+            "kind": "ridge",
+            "alpha": 100.0,
+            "strength": 0.5
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 20,
+            "l2_regularization": 10.0,
+            "max_iter": 80,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          }
+        ]
+      },
+      {
+        "family": "linear",
+        "fold_seed": 20261006,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 192651,
+          "fp": 21796,
+          "fn": 22860,
+          "tn": 91513093,
+          "precision": 0.8983618329937001,
+          "recall": 0.8939265281122541,
+          "f1": 0.8961386926164882,
+          "iou": 0.8118218173083811,
+          "accuracy": 0.9995132882254464
+        },
+        "baseline": {
+          "tp": 192726,
+          "fp": 22425,
+          "fn": 22785,
+          "tn": 91512464,
+          "precision": 0.895770877197875,
+          "recall": 0.894274538190626,
+          "f1": 0.8950220822826254,
+          "iou": 0.8099909219285858,
+          "accuracy": 0.9995072501046317
+        },
+        "difference": 0.0011166103338627886,
+        "paired_95": [
+          -0.0008616041642087152,
+          0.003585455377981572
+        ],
+        "maximum_fitting_minus_held": 0.07999849421355487,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "ridge",
+            "alpha": 100.0,
+            "strength": 0.5
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          }
+        ]
+      },
+      {
+        "family": "boost",
+        "fold_seed": 20261006,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 193163,
+          "fp": 23255,
+          "fn": 22348,
+          "tn": 91511634,
+          "precision": 0.8925459065327284,
+          "recall": 0.8963022769139394,
+          "f1": 0.8944201477557654,
+          "iou": 0.8090054697905061,
+          "accuracy": 0.9995029667445592
+        },
+        "baseline": {
+          "tp": 192726,
+          "fp": 22425,
+          "fn": 22785,
+          "tn": 91512464,
+          "precision": 0.895770877197875,
+          "recall": 0.894274538190626,
+          "f1": 0.8950220822826254,
+          "iou": 0.8099909219285858,
+          "accuracy": 0.9995072501046317
+        },
+        "difference": -0.0006019345268599707,
+        "paired_95": [
+          -0.0020868851942239227,
+          0.0006923470581946967
+        ],
+        "maximum_fitting_minus_held": 0.08011537904395583,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 20,
+            "l2_regularization": 10.0,
+            "max_iter": 80,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          }
+        ]
+      },
+      {
+        "family": "primary",
+        "fold_seed": 20261016,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 190428,
+          "fp": 17387,
+          "fn": 25083,
+          "tn": 91517502,
+          "precision": 0.9163342395880952,
+          "recall": 0.8836115093893119,
+          "f1": 0.8996754274483495,
+          "iou": 0.81764549287671,
+          "accuracy": 0.999537113734654
+        },
+        "baseline": {
+          "tp": 191955,
+          "fp": 17515,
+          "fn": 23556,
+          "tn": 91517374,
+          "precision": 0.9163842077624481,
+          "recall": 0.8906969945849632,
+          "f1": 0.9033580324767461,
+          "iou": 0.8237492811960897,
+          "accuracy": 0.9995523616245815
+        },
+        "difference": -0.0036826050283965683,
+        "paired_95": [
+          -0.007466211513395415,
+          -0.0003184857080067462
+        ],
+        "maximum_fitting_minus_held": 0.04452241133788215,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "kind": "ridge",
+            "alpha": 100.0,
+            "strength": 0.5
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 1.0
+          }
+        ]
+      },
+      {
+        "family": "linear",
+        "fold_seed": 20261016,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 191023,
+          "fp": 17462,
+          "fn": 24488,
+          "tn": 91517427,
+          "precision": 0.9162433748231288,
+          "recall": 0.8863723893443954,
+          "f1": 0.9010603873621449,
+          "iou": 0.8199362157846617,
+          "accuracy": 0.9995427812848773
+        },
+        "baseline": {
+          "tp": 191955,
+          "fp": 17515,
+          "fn": 23556,
+          "tn": 91517374,
+          "precision": 0.9163842077624481,
+          "recall": 0.8906969945849632,
+          "f1": 0.9033580324767461,
+          "iou": 0.8237492811960897,
+          "accuracy": 0.9995523616245815
+        },
+        "difference": -0.0022976451146011767,
+        "paired_95": [
+          -0.005576905598070425,
+          -0.00014150388955996317
+        ],
+        "maximum_fitting_minus_held": 0.048162142298453836,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "kind": "ridge",
+            "alpha": 100.0,
+            "strength": 0.5
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          }
+        ]
+      },
+      {
+        "family": "boost",
+        "fold_seed": 20261016,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 191462,
+          "fp": 17776,
+          "fn": 24049,
+          "tn": 91517113,
+          "precision": 0.9150441124461139,
+          "recall": 0.8884094083364654,
+          "f1": 0.9015300801179049,
+          "iou": 0.8207143990020875,
+          "accuracy": 0.9995441436767578
+        },
+        "baseline": {
+          "tp": 191955,
+          "fp": 17515,
+          "fn": 23556,
+          "tn": 91517374,
+          "precision": 0.9163842077624481,
+          "recall": 0.8906969945849632,
+          "f1": 0.9033580324767461,
+          "iou": 0.8237492811960897,
+          "accuracy": 0.9995523616245815
+        },
+        "difference": -0.001827952358841145,
+        "paired_95": [
+          -0.004749696643024265,
+          0.0010895951811353821
+        ],
+        "maximum_fitting_minus_held": 0.04452241133788215,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 20,
+            "l2_regularization": 10.0,
+            "max_iter": 80,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          },
+          {
+            "kind": "identity",
+            "strength": 0.0
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 0.5
+          },
+          {
+            "kind": "boost",
+            "max_depth": 2,
+            "min_samples_leaf": 30,
+            "l2_regularization": 30.0,
+            "max_iter": 40,
+            "learning_rate": 0.05,
+            "strength": 1.0
+          }
+        ]
+      }
+    ],
+    "official_test_loaded": false
+  },
+  "source_sha256": {
+    "axis_v22.py": "0d9d46740053d3f69c8268b256603dbe8b7d3dd30fc9644e63c0b32f210bb0d1",
+    "scripts/check_round22.py": "aecde72f502940cc28027ff48d0589aa5a6dfdd48fe0bceb2c66d31364b97dde",
+    "scripts/run_round22.py": "6d997ac31b2516394778ed155040338f3bb81d04cbcf822629e7c03832af3c0d",
+    "qa/preflight_axis22.py": "f2ebb6aebb9c0824ea81a118708482f1f26be6bebda3f8bad8c49b0e506bb7ab"
+  },
+  "input_protocol_sha256": "3f795cb08274be99e2a7e2112381faa594443e0b71dc12040dfc19e22672e6ee",
+  "official_test_loaded": false,
+  "limitations": "Adaptive reuse of the same 350-image pool; two partitions overlap and are not independent datasets. Weak ellipses are not precise defect masks. Supervised postprocessing with Train weak labels; not fully unsupervised."
+}

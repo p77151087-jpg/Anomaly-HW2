@@ -1,0 +1,42 @@
+{
+  "graph_project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+  "graph_status": "unavailable: Transport closed",
+  "tier": "Task-directed direct source verification; no graph completeness claim",
+  "fallback": "Relevant source ranges read directly; new sources written and syntax checked; experiment audit verifies hashes and restores actual predictions.",
+  "paths": [
+    "unet_v14.py",
+    "unet_opt_v15.py",
+    "scripts/check_round14.py",
+    "scripts/check_round15.py",
+    "scripts/run_round15.py",
+    "scripts/check_round7.py",
+    "hw2.py",
+    "optimize_hw2.py",
+    "scripts/build_report.py",
+    "scripts/build_report_round15.py",
+    "scripts/build_package.py",
+    "qa/verify_submission.py",
+    "qa/render_pdf.py",
+    "qa/check_report_v15.py",
+    "scripts/render_with_word.ps1",
+    "scripts/make_round15_report_plot.py"
+  ],
+  "source_sha256": {
+    "unet_v14.py": "e7cd6de7dc703e2cd7ae0e5258cfa1aaa8cc5350c25fe48b43f24d3be8741da7",
+    "unet_opt_v15.py": "0717376c18b3dd4ade53dd9d3a19b2f990f44a88f5daf696c7a294ea8dc28fc6",
+    "scripts/check_round14.py": "99254a908a945b26be3c665230a087e65b299c108d33a0e260687588a9833bb4",
+    "scripts/check_round15.py": "762a4a5738a76227ade96ee778233f7c42764843a119cc400bf90806480de939",
+    "scripts/run_round15.py": "204ad43479ef9cf1dcdf9cf33227791cdaea00784a005f52fba15e6a7cdc6dea",
+    "scripts/check_round7.py": "fecfbc4c9662b0af0202895a410733879a2c9d1cf8bb9f918494a326db30de5c",
+    "hw2.py": "d6437eb7bb57ecd2c60c21a1e3d3de3a347c2ea293fa3c79f1a3d6294b565e63",
+    "optimize_hw2.py": "f525e11f320fb62957914acd76ace8815b26f706904fe55afefb8dafd51c75ac",
+    "scripts/build_report.py": "72b8ead0fb542388b9aea8811dc484132d063d2b0cb7a528930a2732c2cbff17",
+    "scripts/build_report_round15.py": "8a38a10472cc6a3feba1a83e70548040ab41e0208aa9bd60b57505d3cf99d682",
+    "scripts/build_package.py": "127850ad0a628174a3f06015dcc0704400d797d6d70274ee59b9a878d4a30cca",
+    "qa/verify_submission.py": "410282c82b90b18fc63f821e582809d0a391c677e2d2d01996aa5ca8974a6049",
+    "qa/render_pdf.py": "21e216644a3b89e45c027d231d936985321809daed71f29c17fe6ff29a27c042",
+    "qa/check_report_v15.py": "8e101809fadafb56ec4f4112ea0c139eaf3059021c96152414a9e211a45e93d3",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219",
+    "scripts/make_round15_report_plot.py": "7ebb708aef2384406dd0866967855a4973ac7cc0bcf967a6ecfd36c440bfe1f2"
+  }
+}

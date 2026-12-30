@@ -1,0 +1,50 @@
+{
+  "tier": "Tier 2 task-directed direct-source fallback",
+  "project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+  "graph_available": false,
+  "graph_attempts": [
+    "index_status",
+    "search_graph targeted DRAEM training and simulator",
+    "check_index_coverage all relied and new paths"
+  ],
+  "failure": "Transport closed",
+  "generation_claim": null,
+  "coverage_claim": "Unavailable; no exhaustive untested-method claim",
+  "source_sha256": {
+    "draem_v18.py": "9072b17679fa05be66a32417015be1248eed1b3ca7cee54fa34f238dd1affecd",
+    "scripts/check_round18.py": "4edbd42e903f6498b72e6b0644e45f99dddb9b433a836a02e5a1c2c43899219e",
+    "scripts/run_round18.py": "20072ec1c4f705ef4be460207e2305c32d482c9601732459727fd579b632fce6",
+    "qa/preflight_draem18.py": "53b73b65dafc2ad9aa323c346405238eab84cd7b5efb09784ebae9253d34df47",
+    "draem_v17.py": "27234624d7a210239da16e5920ce2df763b145441c28a12fb3e236bf23b50313",
+    "scripts/check_round17.py": "479effd9005417d29610676d5e81c8b14b5ef2bf411101ad57569c11dceb7d65",
+    "reference/draem_official/data_loader.py": "92e6309293c8e36277471393d29f3cf13d007ccfb1fbacb3a5acfc4406c14ecd",
+    "reference/draem_official/model_unet.py": "fc8995f7f26599ea323dca5dfdae83ede3e19bf802cd0b748ecd46bea2beec1c",
+    "reference/draem_official/loss.py": "556a7718294b79d504e36673da537abfe5c3bacd49a0fe27ff1d87d3645981f9",
+    "reference/draem_official/perlin.py": "b6ab97c1fd81d0da2513f99bda6fdc65d96536d7abe4dab49f55bf73a7d64fc1",
+    "qa/status_round18.py": "8cc72c52533e06ab78bd0b2cdc46d22d981afcb89da02328b4c21d00e9d0256c",
+    "scripts/build_report_round18.py": "ea6c6555bd625eebdef25fa4d392db5b2f929528421baab8172d678c6b41c577",
+    "scripts/make_round18_report_plots.py": "0d96a549bd21fab57651d0f5f53a835d0019700235e0c3b9ea444de351113adf",
+    "scripts/build_report.py": "87f464cdb9f757c81141a8ab9a78f7e749827107369a96cdf93b30994ec748e8",
+    "scripts/build_package.py": "fe7314ce459ea76d1d835ad66f758dffd8587e06ca6a93a79714e7dd4def86d0",
+    "qa/verify_submission.py": "e93d4c2426fd6496a7e2759cb4ff35d4623a0d3665a1297040f552290b8e20ad",
+    "qa/render_pdf.py": "99067422ea81e20dbd3161ea0cdba6152582ef6d67a429565360a63e17af8c65",
+    "qa/check_report_v18.py": "290e7f185e46135c379db93656c6a2e99c8991fdc28515b6303d203b3e426f0e",
+    "scripts/prepare_draem17.py": "a6d71b51ca90673c9efc76ade886af1613a4e6e7fb354fd53e02e3da76600d53",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219",
+    "qa/check_notebook_line_endings.py": "f2d43b1c827d384afc556ed74f1d20a14ccfeca9d2a3f25696607ad3cb273d3a",
+    "qa/finalize_round18_artifacts.py": "3e9dad20674654fb06c33ef1daa2441f3a9e72a3ce4f776e05730d16a37da20e"
+  },
+  "evidence": "Exact source reads and authored sources, AST, successful preflight: paired stateless draws across Windows workers, synthetic-only proxy independent dense masks, finite joint gradients for all four arms",
+  "preflight_sha256": "3e9980f125a7f6e89da61440798787947be400cd3a7df25c731a35c2719f8795",
+  "artifact_sources_state": "Completed; independent ML audit, 48-page visual QA and final submission verification passed",
+  "independent_verification_sha256": "4aaccfa0ec83d58abf81e9b765c85e1008eee3ec75b83f1b319aaf7c0c7fa262",
+  "notebook_line_endings_qa_sha256": "be0d031488d008478ac70631380cbe32d1907aca245b4cb85a7c90b0e472afec",
+  "final_artifact_source_ast_passed": true,
+  "final_layout_sha256": "4841d09b0bb435a9d7416d3041867d76a2f593c9b4f9c97c42a0a0c1d097e76f",
+  "submission_verification_sha256": "ce4e734319a1a86130c3c38834971858321273882e584096d84e2f6415b02d78",
+  "final_artifact_sha256": {
+    "AD_HW2_唐懷毅_P77151087.zip": "b8cc80190838a0c7f9872286fb18cb0f021a2d88b5e9e8d7559dd793ab817596",
+    "submission/AD_HW2.ipynb": "3da88371321ee6b323b68529d164b3cfe06a5387df711fb814491783c4a0d12c",
+    "submission/AD_HW2_Report_唐懷毅_P77151087.docx": "a9cde2b90b4d409de9ce131a87e8d7583e62e6b6a44e450e7a02541aa7187b88"
+  }
+}

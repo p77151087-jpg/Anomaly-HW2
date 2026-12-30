@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "state": "Completed",
+  "source_sha256": {
+    "axis_v22.py": "0d9d46740053d3f69c8268b256603dbe8b7d3dd30fc9644e63c0b32f210bb0d1",
+    "scripts/check_round22.py": "aecde72f502940cc28027ff48d0589aa5a6dfdd48fe0bceb2c66d31364b97dde",
+    "scripts/run_round22.py": "6d997ac31b2516394778ed155040338f3bb81d04cbcf822629e7c03832af3c0d",
+    "qa/preflight_axis22.py": "f2ebb6aebb9c0824ea81a118708482f1f26be6bebda3f8bad8c49b0e506bb7ab",
+    "scripts/build_report.py": "6fdb60133da98a62f9ca70c2fd1307a51a383a30db82223a05901d3f4f6219f9",
+    "scripts/build_report_round22.py": "c21ba0fbd950b7d8c71f7de3f7e1feaec351a8fde2771e40634dd2b436b18221",
+    "scripts/make_round22_plots.py": "96846bd46f734d1304483f25e160aab797c79d86b031035d31ff8fe4e8836f14",
+    "scripts/build_package.py": "5ee6612d68058b553a38030190806c7e645fe24ff38df600c0cf1d5686ee8cc1",
+    "qa/verify_submission.py": "26b8664e3dba3c627182aa27b4432cf9906a139617ef0b976a1830e7612be8fd",
+    "qa/archive_round21.py": "47d410f7791825e0d49eda803c48eec9fc5064d12672fd7295d896e1c327ee60",
+    "qa/prepare_artifact_helpers22.py": "331b045631de5ba25d6f1a85432993d9ed878dd017f437bcc31859ba8f5481ae",
+    "qa/finalize_round22_artifacts.py": "70141ce4cbe430434119694648745b3fcf54982fc9f0675afb3f3a518b287ecc",
+    "qa/check_notebook_round22.py": "2919664bab08d80e0cf27b92250647ae5c93360eab6e44d3cda7fdb42a29aea3",
+    "qa/render_report22_pdf.py": "bd21c48e9d73971cf0342752b56219c6bb338b0cdd515e163b3c936e9aec691d",
+    "qa/check_report_v22.py": "af8ef623aeeff30f9ad9cbeaccb1d0b41dc97d8e6fac95115968ab52c769b861",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219"
+  },
+  "final_layout_sha256": "994166d9e3f46f7978d56df2eb7693d5cbb1152707d6a409c2464163f8dfe0a9",
+  "input_protocol_sha256": "3f795cb08274be99e2a7e2112381faa594443e0b71dc12040dfc19e22672e6ee",
+  "experiment_verification_sha256": "5793154362794b475f4ef5ba1cb6d4e8d1c80778c423024972de8d90b6c111be",
+  "graph_evidence": {
+    "project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+    "tier": 2,
+    "generation": "2026-10-04T14:11:24Z",
+    "limitation": "Graph contains only two nodes and reports relied paths as freshness=not_tracked. Source reads and runtime checks used instead; no exhaustive graph claims."
+  },
+  "prior_artifacts_preserved": {
+    "submission/AD_HW2_Report_唐懷毅_P77151087.docx": "03ce9d044d67ad039b0e958e235b2f905e0e9c2c1483f8736b8ee58cdb7493c3",
+    "submission/AD_HW2.ipynb": "eeca0a4bbd6645d27dfea4ecf6cce4641ebff715c18f120304c7cd5fe1167767",
+    "AD_HW2_唐懷毅_P77151087.zip": "e2fe36bd834416e7902ebe1b0b80552bd8e0d593170fc863d5c679f98e89e50d",
+    "qa/final_verification.json": "b2ca200286387ece8b11af0b4def672374dbe59e0ee7a0d938a2bfeab3399aea",
+    "qa/round20_21_source_verification.json": "a48062447ba64c853cc6ba7301eb97d4c88b03e3db135c3c2bc729a95f03954a"
+  },
+  "completed_at": "2026-10-13T05:22:23.246268+00:00",
+  "final_submission_exit_code": 0,
+  "final_artifact_sha256": {
+    "submission/AD_HW2_Report_唐懷毅_P77151087.docx": "334bd86a738642cd48d4909202e44b93e5a8cf5f799f6d781eeb3df819228ac2",
+    "submission/AD_HW2.ipynb": "f44999e025ad06340dff86a32f36bfd12436183eab72471fd6776d09d2a0afec",
+    "AD_HW2_唐懷毅_P77151087.zip": "f20d3233ab3e2dbe5503cc3ecc3a4ff7ee519753141595d7e93b1dd9e2077b1f",
+    "qa/final_verification.json": "eb731c948a3f3823ebf3183d67499c2dd3f12e21df0c72d948dc9e74fce40c71",
+    "qa/notebook_round22_bytes_verified.json": "511c4ef717d5f06ea8b11c41dab0df8f699134900582f012d231662ccf22080c"
+  },
+  "training_runtime": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6"
+  }
+}

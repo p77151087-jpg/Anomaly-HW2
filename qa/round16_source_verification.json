@@ -1,0 +1,31 @@
+{
+  "tier": "Verify (Tier 2), bounded task-directed direct-source fallback",
+  "graph_project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+  "graph_status": "unavailable: Transport closed for index_status/search_graph/check_index_coverage",
+  "current_graph_generation_confirmed": false,
+  "graph_completeness_claimed": false,
+  "fallback": [
+    "Read exact U-Net model, probability inference, normalization, postprocess, and audit helpers",
+    "New round16 numerical moment geometry and grouped inner selection reviewed directly",
+    "Existing ML dependency and prior checkpoint/evidence SHA checks; no edits to frozen ML sources",
+    "AST parse of all changed Python sources; runtime restoration and independent dense-mask checks"
+  ],
+  "source_sha256": {
+    "unet_v14.py": "e7cd6de7dc703e2cd7ae0e5258cfa1aaa8cc5350c25fe48b43f24d3be8741da7",
+    "unet_opt_v15.py": "0717376c18b3dd4ade53dd9d3a19b2f990f44a88f5daf696c7a294ea8dc28fc6",
+    "unet_ellipse_v16.py": "51a6a34c4b609ceffdabb5317d66b8e293b97c0dc83fdbd8ceb482afbb77a4fe",
+    "scripts/check_round14.py": "99254a908a945b26be3c665230a087e65b299c108d33a0e260687588a9833bb4",
+    "scripts/check_round7.py": "fecfbc4c9662b0af0202895a410733879a2c9d1cf8bb9f918494a326db30de5c",
+    "scripts/check_round16.py": "b2233976370970345af24bcf3eb6e7dc826e2c78c53b3c1f5dd2c1c393f1c10a",
+    "scripts/run_round16.py": "f86b677a5dd74f498e5c81db6ef8a881dceda3de5d27db7ec637e656c373c0f6",
+    "scripts/build_report.py": "360a9b0f11776fabe6ced4f5939a31e7e2044ad0ba5f8043abcb7c10feaea2d3",
+    "scripts/build_report_round16.py": "78a83ee30bd30df78e480844a052e5dec9e9429152065219c295affced686e55",
+    "scripts/build_package.py": "6aadcb814de0de7d8335490370131bcf6f843d9a38022b499ca128fa697b02fd",
+    "qa/verify_submission.py": "b574a51dd403b35a2625aad1ffc8356e4a9231f37cb7c22bc90fe14a78932a3c",
+    "qa/render_pdf.py": "bf0fc46df94f0f29776859c123414a111cbbadbc2a03fef7a1289259e6ea1f39",
+    "qa/check_report_v16.py": "e1a2c0ad4ae0c93802f29c59701c8dfe35df9523f612ce23008e45a08293786c",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219",
+    "scripts/make_round16_report_plot.py": "6df4e0041706a9bb264addf49345ebb001f88eb063398e9f43bc66e6d8a0f0c5"
+  },
+  "display_plot_only": "Report comparison plot enlarges labels using verified JSON; no ML source, checkpoint, input protocol or metric changed."
+}

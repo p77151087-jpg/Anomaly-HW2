@@ -1,0 +1,10 @@
+{
+  "image_counts": {
+    "training": 800,
+    "validation": 350,
+    "test": 1150
+  },
+  "exact_file_duplicates_between_groups": [],
+  "normal_only_autoencoder_training": true,
+  "note": "Test images were read only to compare exact file hashes; no new Test predictions or parameter search performed. Exact-file audit does not rule out near duplicates."
+}

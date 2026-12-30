@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "ellipse orientation",
+    "translation invariance",
+    "isolated noise rejection",
+    "empty predictions",
+    "RMS residual values",
+    "all selected tuning/confirmation confusion counts reproduced",
+    "scikit-learn F1 parity"
+  ],
+  "test_loaded": false
+}

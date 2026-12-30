@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "state": "Completed",
+  "adopt_candidate": false,
+  "official_test_loaded": false,
+  "official_test_evaluation_rounds": 5,
+  "experiment_verification_sha256": "fddbd3119de356ffbb964dedc84bef65024d371ecb9d0969e10af2e952532003",
+  "input_protocol_sha256": "6f4defb86f8dd0c77444a118ba1e0c1951e10da0f970646140ecd94383f94304",
+  "source_sha256": {
+    "scripts/build_round29_supplement.py": "abb6f1fa41e950a6f1e5dc386303d49e7c3fed7c0e5141e2936f9bd5cca97d1b",
+    "scripts/make_round29_plots.py": "95ee0e8e011564ee93e5128d2a48df93a7a102489d5fb44cc61d3ef3a62442fa",
+    "qa/archive_before_round29.py": "8bf5e36c38fd26e36aea9cce186332cc68e7df4f4dff15058e7ffdf46aae730d",
+    "qa/check_round29_notebook.py": "b6437ecbd6f97191b7f819b005f1c2e4a515fc52318351ee7b27d9fef29ee254",
+    "qa/render_round29_pdf.py": "b6c05ff33eeda6a91915bb9dd6a7cca55dc000d88669f487c6d6843f70828dd6",
+    "qa/build_round29_package.py": "b9cfea04f407eb9d68e5cd3bc8ebad4279897858360b32e1a2fca848da944f4e",
+    "qa/check_round29_artifacts.py": "bff734fbaedbbc4be12e5301c61f104e4d2b46e13bcf4a6557b862415a7c62ad"
+  },
+  "graph_evidence_sha256": "a78ef832bd31dd7de8ea5f863cf7bb5725a429fa50d6f97335f6ab7871e67137",
+  "all_prior_zip_members_preserved": true,
+  "prior_reports_and_notebooks_unchanged": true,
+  "zip_member_count": 1316,
+  "artifact_sha256": {
+    "submission/AD_HW2_Robust_Geometry_唐懷毅_P77151087.docx": "7d41189359682da7014f89bd5cdb0d85953e5ebd7e5d3e69fc5c6a030d2e25c5",
+    "submission/AD_HW2_Robust_Geometry.ipynb": "72ed79c19acacafe2573d7b433d93e91981aa0448e5da57137b59c278000135d",
+    "AD_HW2_唐懷毅_P77151087.zip": "2567b15af99e9caf0afdd18bb6e5aa4421cc923e4d9b5fe6bbb0805d845bf2f9"
+  },
+  "notebook_verification_sha256": "b384d6293b926b3177df2dfa75968f9aec514810506a341f45af192c2cfbc34d",
+  "layout_verification_sha256": "ceaef8509f317ce05c7827c16429e48484fdc9d1d7cb1680d639b33e249a8107"
+}

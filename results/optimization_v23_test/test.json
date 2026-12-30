@@ -1,0 +1,82 @@
+{
+  "evaluated_at": "2026-10-13T07:22:47.088955+00:00",
+  "frozen_at": "2026-10-13T07:00:37.382970+00:00",
+  "freeze_sha256": "85210f5f0df3a45c72aa09609447d65edcbdf894c5f71dfcc4e1a2335442eff9",
+  "images": 1150,
+  "arms": [
+    {
+      "name": "original_ae",
+      "weight": 0.0,
+      "pixel_metrics": {
+        "tp": 186785,
+        "fp": 27574,
+        "fn": 20730,
+        "tn": 301230511,
+        "precision": 0.8713653263917074,
+        "recall": 0.9001036069681709,
+        "f1": 0.8855013582254417,
+        "iou": 0.7945288805516209,
+        "accuracy": 0.9998397694463316
+      },
+      "image_metrics_separate": {
+        "tp": 149,
+        "fp": 1,
+        "fn": 1,
+        "tn": 999,
+        "precision": 0.9933333333333333,
+        "recall": 0.9933333333333333,
+        "f1": 0.9933333333333333,
+        "iou": 0.9867549668874173,
+        "accuracy": 0.9982608695652174
+      },
+      "normal_false_images": 1,
+      "normal_images": 1000
+    },
+    {
+      "name": "ae_plus_cwssim",
+      "weight": 0.1,
+      "pixel_metrics": {
+        "tp": 185133,
+        "fp": 26355,
+        "fn": 22382,
+        "tn": 301231730,
+        "precision": 0.8753830004539265,
+        "recall": 0.8921427366696384,
+        "f1": 0.8836834103813099,
+        "iou": 0.7916064480266815,
+        "accuracy": 0.9998383331298828
+      },
+      "image_metrics_separate": {
+        "tp": 149,
+        "fp": 2,
+        "fn": 1,
+        "tn": 998,
+        "precision": 0.9867549668874173,
+        "recall": 0.9933333333333333,
+        "f1": 0.9900332225913622,
+        "iou": 0.9802631578947368,
+        "accuracy": 0.9973913043478261
+      },
+      "normal_false_images": 2,
+      "normal_images": 1000
+    }
+  ],
+  "difference_pixel_f1": -0.0018179478441318064,
+  "paired_difference_95": [
+    -0.005859904898609681,
+    0.0011423467294565748
+  ],
+  "baseline_exactly_matches_historical_per_image_counts": true,
+  "official_test_evaluation_rounds": 5,
+  "official_test_loaded": true,
+  "validation_adoption_gate_passed": false,
+  "adopt_candidate": false,
+  "seconds": 1318.8189978599548,
+  "neural_weights_fixed": true,
+  "cache_sha256": {
+    "residuals.npy": "9bf8fe393424c1c22e08d78a2313fae07f8768492de53ecd7f841a0acfecb101",
+    "cw_scores.npy": "6a4a10d708f05714e2049afcaa8982dcd014d7a670105077b3a863d8a8a7f099",
+    "predictions_packed.npy": "0ebc43f4ae7eda8c67421544a08073f1395484b90f55c1f403c2225b03875134"
+  },
+  "limitations": "Fifth benchmark of the same previously exposed official Test, not a fresh independent holdout. Validation pool reused adaptively; pooled inner selection overlaps and is not an unbiased generalization estimate. Previous validation gate failed; no automatic model promotion from this Test."
+}

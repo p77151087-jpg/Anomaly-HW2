@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "adopt_candidate": false,
+  "experiments": [
+    {
+      "fold_seed": 20261006,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 191344,
+        "fp": 21227,
+        "fn": 24167,
+        "tn": 91513662,
+        "precision": 0.9001415997478489,
+        "recall": 0.8878618724798271,
+        "f1": 0.8939595684938867,
+        "iou": 0.8082521606163776,
+        "accuracy": 0.9995052446637834
+      },
+      "baseline": {
+        "tp": 192726,
+        "fp": 22425,
+        "fn": 22785,
+        "tn": 91512464,
+        "precision": 0.895770877197875,
+        "recall": 0.894274538190626,
+        "f1": 0.8950220822826254,
+        "iou": 0.8099909219285858,
+        "accuracy": 0.9995072501046317
+      },
+      "difference": -0.0010625137887386726,
+      "paired_95": [
+        -0.006628648076533392,
+        0.004827325706964509
+      ],
+      "maximum_fitting_minus_held": 0.07999849421355487,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "alpha": 1.0,
+          "strength": 0.5
+        },
+        {
+          "alpha": 0.0,
+          "strength": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "strength": 0.0
+        },
+        {
+          "alpha": 10.0,
+          "strength": 0.5
+        },
+        {
+          "alpha": 0.0,
+          "strength": 0.0
+        }
+      ]
+    },
+    {
+      "fold_seed": 20261016,
+      "partition_seed": 2120,
+      "held_out": {
+        "tp": 189459,
+        "fp": 17156,
+        "fn": 26052,
+        "tn": 91517733,
+        "precision": 0.9169663383587833,
+        "recall": 0.8791152191767474,
+        "f1": 0.8976419362939028,
+        "iou": 0.8142925296668629,
+        "accuracy": 0.9995290701729911
+      },
+      "baseline": {
+        "tp": 191955,
+        "fp": 17515,
+        "fn": 23556,
+        "tn": 91517374,
+        "precision": 0.9163842077624481,
+        "recall": 0.8906969945849632,
+        "f1": 0.9033580324767461,
+        "iou": 0.8237492811960897,
+        "accuracy": 0.9995523616245815
+      },
+      "difference": -0.0057160961828433,
+      "paired_95": [
+        -0.014042037377847505,
+        6.110080176467166e-05
+      ],
+      "maximum_fitting_minus_held": 0.048162142298453836,
+      "normal_false_images": 0,
+      "baseline_normal_false_images": 0,
+      "selections": [
+        {
+          "alpha": 100.0,
+          "strength": 1.0
+        },
+        {
+          "alpha": 0.0,
+          "strength": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "strength": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "strength": 0.0
+        },
+        {
+          "alpha": 100.0,
+          "strength": 0.5
+        }
+      ]
+    }
+  ],
+  "held_image_predictions_verified": 700,
+  "unique_validation_images": 350,
+  "checkpoints_sha256": {
+    "teacher2120/20261006_fold0.joblib": "ca5429ed81110c826f8ff043cad6fdf37e093cd15938d31c7f42da5aabb00407",
+    "teacher2120/20261006_fold1.joblib": "e865d0857506234d49b8efe0c7e04bc8b10d59d09ff9facad7689c8b37044f4a",
+    "teacher2120/20261006_fold2.joblib": "479ec949ccc777af93c2b9a29eb0c48ef56925246080abb6392c20b966e24ea9",
+    "teacher2120/20261006_fold3.joblib": "59432a058824967848fa09a7dd65b0ce592ae2c19dea8d9d8b7f4504ddab61ce",
+    "teacher2120/20261006_fold4.joblib": "be6d3347e78d029d42ebf884f37c0c6286b6b252acc3bc9eb92cced05b249277",
+    "teacher2120/20261016_fold0.joblib": "d38a43693f8d2f5366f82c0bbb47b88fff0389b5f766bfeb97c7a4dec6d3adfe",
+    "teacher2120/20261016_fold1.joblib": "e7095de728739d2623974de381eda34e5c1205dc79cb49faa600b48f861e489a",
+    "teacher2120/20261016_fold2.joblib": "e2b512579651121a2992f500a4197bc95a52433bb1f01d19f0a6afec310cc5eb",
+    "teacher2120/20261016_fold3.joblib": "5c500cf6ba8c2e9d093065e5844552d4d85d41a8df7e88d95ea72ec3d7db41da",
+    "teacher2120/20261016_fold4.joblib": "d8dc8034fb5acf444f5790ff4353741aba238130664b0a8d851172a37899670c"
+  },
+  "independent_dense_masks": true,
+  "inference_label_independence_verified": true,
+  "teacher_crossfit_and_outer_isolation_verified": true,
+  "baseline_exactly_matches_frozen_reference": true,
+  "repeat_gate": {
+    "repeat_teacher_partition": false,
+    "rows": [
+      {
+        "fold_seed": 20261006,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 191344,
+          "fp": 21227,
+          "fn": 24167,
+          "tn": 91513662,
+          "precision": 0.9001415997478489,
+          "recall": 0.8878618724798271,
+          "f1": 0.8939595684938867,
+          "iou": 0.8082521606163776,
+          "accuracy": 0.9995052446637834
+        },
+        "baseline": {
+          "tp": 192726,
+          "fp": 22425,
+          "fn": 22785,
+          "tn": 91512464,
+          "precision": 0.895770877197875,
+          "recall": 0.894274538190626,
+          "f1": 0.8950220822826254,
+          "iou": 0.8099909219285858,
+          "accuracy": 0.9995072501046317
+        },
+        "difference": -0.0010625137887386726,
+        "paired_95": [
+          -0.006628648076533392,
+          0.004827325706964509
+        ],
+        "maximum_fitting_minus_held": 0.07999849421355487,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "alpha": 1.0,
+            "strength": 0.5
+          },
+          {
+            "alpha": 0.0,
+            "strength": 0.0
+          },
+          {
+            "alpha": 0.0,
+            "strength": 0.0
+          },
+          {
+            "alpha": 10.0,
+            "strength": 0.5
+          },
+          {
+            "alpha": 0.0,
+            "strength": 0.0
+          }
+        ]
+      },
+      {
+        "fold_seed": 20261016,
+        "partition_seed": 2120,
+        "held_out": {
+          "tp": 189459,
+          "fp": 17156,
+          "fn": 26052,
+          "tn": 91517733,
+          "precision": 0.9169663383587833,
+          "recall": 0.8791152191767474,
+          "f1": 0.8976419362939028,
+          "iou": 0.8142925296668629,
+          "accuracy": 0.9995290701729911
+        },
+        "baseline": {
+          "tp": 191955,
+          "fp": 17515,
+          "fn": 23556,
+          "tn": 91517374,
+          "precision": 0.9163842077624481,
+          "recall": 0.8906969945849632,
+          "f1": 0.9033580324767461,
+          "iou": 0.8237492811960897,
+          "accuracy": 0.9995523616245815
+        },
+        "difference": -0.0057160961828433,
+        "paired_95": [
+          -0.014042037377847505,
+          6.110080176467166e-05
+        ],
+        "maximum_fitting_minus_held": 0.048162142298453836,
+        "normal_false_images": 0,
+        "baseline_normal_false_images": 0,
+        "selections": [
+          {
+            "alpha": 100.0,
+            "strength": 1.0
+          },
+          {
+            "alpha": 0.0,
+            "strength": 0.0
+          },
+          {
+            "alpha": 0.0,
+            "strength": 0.0
+          },
+          {
+            "alpha": 0.0,
+            "strength": 0.0
+          },
+          {
+            "alpha": 100.0,
+            "strength": 0.5
+          }
+        ]
+      }
+    ],
+    "official_test_loaded": false
+  },
+  "source_sha256": {
+    "width_v21.py": "fbbf82bd2b03b1930bcff76fe2b4a85e0da492b058c56a3ef03ad1126a449161",
+    "scripts/check_round21.py": "bca9909a086f528efbbf293e33b74e81cba1aca55d4ab414a1b637b849c8f97c",
+    "scripts/run_round21.py": "67cf027f8105635eacf10dd62879e01e6b2e80bf30a97660fe7df25ac5c160b4"
+  },
+  "input_protocol_sha256": "3dc1b54c418bafe387f16bf7abf393fafc6c02dc866524923bcb2c68f4e7ce84",
+  "official_test_loaded": false,
+  "limitations": "Same validation pool reused adaptively; outer folds overlap across partitions. Labels are weak ellipses, not precise defect masks. Deterministic ridge partition replication is robustness, not independent unseen-data confirmation."
+}

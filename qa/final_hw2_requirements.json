@@ -1,0 +1,22 @@
+[
+  {
+    "slide": 7,
+    "text": "HW2\nSemi-supervised Anomaly Detection using AutoEncoders"
+  },
+  {
+    "slide": 8,
+    "text": "Code & Dataset\nAbout the code \nGitHub\n範例\n\nDataset\nhttps://zenodo.org/record/8086136"
+  },
+  {
+    "slide": 9,
+    "text": "Criteria for marking\nData-set\nF1 Score\nDAGMC8\n0.96\nRSDDsI\n0.81"
+  },
+  {
+    "slide": 10,
+    "text": "Report\nYour report should answer the question below :\nPlease describe your model\nWhich parameters (learning_rate, training_steps, batch_size… etc.) you change? How it affect your result?\nHow many layers? How many neurons for each layer? How it affect your result?\nWhich function have you tried? Which one is better? Why? Please compare to each other.\nLoss\nYour final loss of testing data is? Is there any way you can improve it? Please describe.\nF1 score\nYour final F1 score is? Is there any way you can improve it? Please describe."
+  },
+  {
+    "slide": 11,
+    "text": "Hand in your homework\nIf you didn’t modify the code but submit your report in time, your score will be B\nTry to modify the code to get a better \"F1 score” will be a bonus\nThe more details in your report the more score you get (You can add some graphs)\nSubmit your homework to Moodle\nYour file should include your report(.docx) and code(.ipynb or .py)\nAfter you sent your work, your homework is done\nHomework 2 due : 11/12"
+  }
+]

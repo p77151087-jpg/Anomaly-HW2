@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "code_cells_executed": 4,
+  "test_images_opened": false,
+  "neural_training": false,
+  "source_sha256": "938d4f2ae1231f0aff4af7578e771e413a723d17f943b337f716eac15d509ae4",
+  "notebook_sha256": "5f59d535c4455aa8f2d0a21596b5e921bed41d5c5f2304a90576dfd558c1e162",
+  "freeze_sha256": "85210f5f0df3a45c72aa09609447d65edcbdf894c5f71dfcc4e1a2335442eff9"
+}

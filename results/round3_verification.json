@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "test_loaded": false,
+  "checks": [
+    "seeded synthetic corruption deterministic",
+    "input range and shape",
+    "normal identity at initialization",
+    "fixed ensemble arithmetic",
+    "exact duplicate audit",
+    "disjoint outer folds and full coverage",
+    "prediction ignores labels and image paths",
+    "scikit-learn pixel F1 parity"
+  ]
+}

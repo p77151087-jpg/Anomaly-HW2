@@ -1,0 +1,46 @@
+{
+  "evaluated_at": "2026-10-05T11:54:39.782111+08:00",
+  "frozen_at": "2026-10-05T11:52:27.642581+08:00",
+  "config": {
+    "form": "ratio_kernel",
+    "alpha": 0.001,
+    "axis_only": true,
+    "gamma_factor": 0.25,
+    "pose_correction": true,
+    "filter": true
+  },
+  "images": 1150,
+  "pixel_metrics": {
+    "tp": 186785,
+    "fp": 27574,
+    "fn": 20730,
+    "tn": 301230511,
+    "precision": 0.8713653263917074,
+    "recall": 0.9001036069681709,
+    "f1": 0.8855013582254417,
+    "iou": 0.7945288805516209,
+    "accuracy": 0.9998397694463316
+  },
+  "image_metrics_separate": {
+    "tp": 149,
+    "fp": 1,
+    "fn": 1,
+    "tn": 999,
+    "precision": 0.9933333333333333,
+    "recall": 0.9933333333333333,
+    "f1": 0.9933333333333333,
+    "iou": 0.9867549668874173,
+    "accuracy": 0.9982608695652174
+  },
+  "pixel_bootstrap_95_interval": [
+    0.8545752879063734,
+    0.9094430810903444
+  ],
+  "paired_improvement_95_interval": [
+    0.012470270600765618,
+    0.07246608315330128
+  ],
+  "goal_achieved_pixel_f1_over_096": false,
+  "reconstruction": "Identical neural weights and preprocessing as round 3; only geometry/filter changed.",
+  "limitation": "Fourth evaluation on same official Test. Validation reused adaptively. Bootstrap omits model-selection uncertainty. Geometry and filter use real Train weak masks."
+}

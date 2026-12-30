@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "all_code_cells_executed": 21,
+  "notebook_sha256": "fc16ca34c7de95e1817b23f162a86fddb240f66c3e466eb5a1b157ed5b4632c8",
+  "embedded_weights": 3,
+  "real_train_example_inference_images": 3,
+  "official_test_re_evaluated": false,
+  "new_neural_training": false,
+  "default_network_download": false,
+  "isolated_workspace": "C:\\成大專案\\Anomaly-HW2\\qa\\final_nb_execution\\hw2_final_workspace",
+  "preserved_sha256": {
+    "results/optimization_v4/test.json": "f5ce538d9d0e55bdd727e8e777f4fd8ec99670a4a2e30929d41684ede40229ba",
+    "results/optimization_v32/verification.json": "08f737bb790e9cd4fe6051460c2c2d2a1a04dd80c671e333ce9e1aeb9f0980b3",
+    "qa/round32_artifacts_verification.json": "83c6a0ec606aa1742e7bf6d7c788ee1537ae9f50ec5bfcfacaeb7626652acbbb",
+    "AD_HW2_唐懷毅_P77151087.zip": "f127ee9d02320b97c22ce25725d03f4f63e3719ca44a817641aaa96797c3cc45"
+  },
+  "input_manifest_sha256": "8fcf0354a2504bf2c2d47a76ba1f2e2c46e36400c82d9286b3a0add943436c9d",
+  "source_sha256": "33a2243cfc89c7cdce152627339bbdb66b1e90b85ff013851cccf0d041ddcd69"
+}

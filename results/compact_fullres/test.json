@@ -1,0 +1,48 @@
+{
+  "experiment": "compact_fullres",
+  "selected_before_test": {
+    "selected": "compact_fullres",
+    "criterion": "highest validation pixel F1; no Test images used",
+    "validation_f1": 0.5519647596766254,
+    "completed_experiments": [
+      "compact_fullres",
+      "compact_l1",
+      "compact_lower_lr",
+      "compact_mse",
+      "compact_relu",
+      "compact_shallower",
+      "compact_wider",
+      "sample_baseline",
+      "sample_fullres",
+      "sample_fullres_sigmoid"
+    ]
+  },
+  "images": 1150,
+  "normal_images": 1000,
+  "defective_images": 150,
+  "input_size": [
+    512,
+    512
+  ],
+  "evaluation_mask_size": [
+    512,
+    512
+  ],
+  "reconstruction": {
+    "mse": 0.0010371310267921375,
+    "mae": 0.025621177852153777
+  },
+  "pixel_metrics": {
+    "tp": 106680,
+    "fp": 139525,
+    "fn": 100835,
+    "tn": 301118560,
+    "precision": 0.4332974553725554,
+    "recall": 0.5140833192781245,
+    "f1": 0.4702459666754827,
+    "iou": 0.3073997233748271,
+    "accuracy": 0.9992026951002038
+  },
+  "smoothing": 33,
+  "threshold": 0.033203125
+}

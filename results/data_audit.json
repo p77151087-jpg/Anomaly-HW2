@@ -1,0 +1,27 @@
+{
+  "split_sizes": {
+    "train_normal": 800,
+    "validation_normal": 200,
+    "validation_defective": 150,
+    "test": 1150
+  },
+  "sample_imagefolder": {
+    "Train": {
+      "count": 150,
+      "classes": [
+        "Label"
+      ],
+      "first_path": "data/Class8/Train/Label/1152_label.PNG",
+      "all_inputs_are_masks": true
+    },
+    "Test": {
+      "count": 150,
+      "classes": [
+        "Label"
+      ],
+      "first_path": "data/Class8/Test/Label/0007_label.PNG",
+      "all_inputs_are_masks": true
+    }
+  },
+  "metric_checks": "passed: scikit-learn agreement, all-normal case, calibration/evaluation consistency"
+}

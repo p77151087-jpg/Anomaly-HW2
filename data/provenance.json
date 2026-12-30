@@ -1,0 +1,14 @@
+{
+  "url": "https://zenodo.org/records/8086136/files/Class8.zip?download=1",
+  "md5": "d02a892a8b6180893c8ea018848606cb",
+  "inventory": {
+    "Train": {
+      "images": 1150,
+      "defect_masks": 150
+    },
+    "Test": {
+      "images": 1150,
+      "defect_masks": 150
+    }
+  }
+}

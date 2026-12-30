@@ -1,0 +1,14 @@
+[
+  {
+    "image": "sample_0.png",
+    "mask": null
+  },
+  {
+    "image": "sample_200.png",
+    "mask": "sample_200_mask.png"
+  },
+  {
+    "image": "sample_201.png",
+    "mask": "sample_201_mask.png"
+  }
+]

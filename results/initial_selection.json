@@ -1,0 +1,14 @@
+{
+  "selected": "compact_wider",
+  "criterion": "highest validation pixel F1; no Test images used",
+  "validation_f1": 0.008590009955896928,
+  "completed_experiments": [
+    "compact_l1",
+    "compact_lower_lr",
+    "compact_mse",
+    "compact_relu",
+    "compact_shallower",
+    "compact_wider",
+    "sample_baseline"
+  ]
+}

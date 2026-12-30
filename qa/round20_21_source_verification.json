@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "source_sha256": {
+    "draem_v20.py": "daf9f22f6527d248bee7f600e43f64d790f7ce1d72b3bb90cca7ea6e6e2417b7",
+    "width_v21.py": "fbbf82bd2b03b1930bcff76fe2b4a85e0da492b058c56a3ef03ad1126a449161",
+    "scripts/check_round20.py": "bb1d45feb52713f305f9db6230b06ce2f7ae2987e49ad7416398d57ef370c2e5",
+    "scripts/check_round21.py": "bca9909a086f528efbbf293e33b74e81cba1aca55d4ab414a1b637b849c8f97c",
+    "scripts/run_round20.py": "5420c21f928c99d87f52fe42d9d6ca991d17e15880b514f41393a5e43b03ca57",
+    "scripts/run_round21.py": "67cf027f8105635eacf10dd62879e01e6b2e80bf30a97660fe7df25ac5c160b4",
+    "qa/preflight_draem20.py": "f840a23aaaa5823c03695bfc12869ade11a8f77bde70ca8f0fdc9ac6e916cf5a",
+    "scripts/check_round20_layout.py": "616940d6ea0f16e1493c55f0c59f123d2c96515eae3c366d47684adcf502f9c3",
+    "scripts/run_round20_layout.py": "02eb5e4180fb0da6701fa317fec7ee9a32dc30891c5a3767209d875435476829",
+    "qa/round20_stitch_probe.py": "35cab13d4f2d425ba3f657f2c5bbdcbaff5d2a117e7f5fa3d8672b46e3084cc6",
+    "scripts/build_package.py": "4a5bd5b65de82cea10ff80844e46c995a013218478ac522bb7c09dac07a0d6c8",
+    "scripts/build_report.py": "427e3f35f8998c37d783e07da5f3876d0aa7e6eddcedc8d432ee3a6bed33421c",
+    "scripts/build_report_round20_21.py": "e1e12f1759a21bf93b600d32a3f052f3edad6c2a9f338062eab0e231e703e0f7",
+    "scripts/make_round20_21_plots.py": "b478169616f40bd51f74fee0e1f130f0b58a00b10a090efc3bc2dbe1e4f98dc9",
+    "qa/archive_round19.py": "1bd246aae4f051d7bcc33ce8deb892aa048358923fade8d24557b0c2f8a25707",
+    "qa/render_report21_pdf.py": "249fc9a87dcb36032cc98ec8b7a1e67e4b45797cdef88bebe934799c43dcbada",
+    "qa/check_report_v21.py": "8cba6d0ef6298cc59a908d490abe9f957fb1a43b61daf27470ea2e42e5762e9e",
+    "qa/check_notebook_round21.py": "7062c9b9fea01bd4e856c1552db87e9738326b531785a459d85376efca802b4c",
+    "qa/verify_sources_round20_21.py": "633d8b2e363142a278df900e709d192a47fdd18817aa0cfcbeb2017c1ae69ee3",
+    "qa/verify_submission.py": "a05f3b113d5e26f3bf2f7d61ac035be30159fe81f0bd549b954bc2a4eb3eb645",
+    "qa/finalize_round20_21_artifacts.py": "89bf480dae5cfc293797e25e58693be8201d64b9b4696fca232ba9f3451fe45b",
+    "scripts/render_with_word.ps1": "e7632dfadcf9ff6edf151d4734b47fab59184edce5f651d1ff154bfb2d9e3219"
+  },
+  "ast_passed": true,
+  "frozen_ml_source_digests_passed": true,
+  "graph_project": "C-e68890e5a4a7e5b088e6a188-Anomaly-HW2",
+  "graph_tier": 2,
+  "graph_generation_confirmed": false,
+  "graph_queries": "index_status, search_graph, check_index_coverage all returned Transport closed",
+  "fallback": "Exact bounded source reads, source/dataset/runtime preflight, independent dense masks and held fold audits; no exhaustive graph claim",
+  "state": "Completed",
+  "verified_at": "2026-10-12T20:49:05.468291+00:00",
+  "final_layout_sha256": "146ecdfe2201b4b1119696e8a1df1f36f5e1e991215ae262a52cbf97de725068",
+  "experiment_verification_sha256": {
+    "20": "8be7b474a87371b74ca37c40db7896a1784b0cad68a79d97f615bcb8f8baabcf",
+    "21": "b813c091e2352b9f68d0514033060cfe12421fd99ccd87843d2b3638372eb5eb"
+  },
+  "final_artifacts_sha256": {
+    "submission/AD_HW2_Report_唐懷毅_P77151087.docx": "03ce9d044d67ad039b0e958e235b2f905e0e9c2c1483f8736b8ee58cdb7493c3",
+    "submission/AD_HW2.ipynb": "eeca0a4bbd6645d27dfea4ecf6cce4641ebff715c18f120304c7cd5fe1167767",
+    "AD_HW2_唐懷毅_P77151087.zip": "e2fe36bd834416e7902ebe1b0b80552bd8e0d593170fc863d5c679f98e89e50d"
+  },
+  "final_submission_verification_sha256": "b2ca200286387ece8b11af0b4def672374dbe59e0ee7a0d938a2bfeab3399aea",
+  "notebook_byte_verification_sha256": "75ec9f538047ccd2c26832db4c74bd266fe1f0938d2923b3de84c618fc552cb9",
+  "completed_at": "2026-10-12T20:53:53.549572+00:00"
+}
